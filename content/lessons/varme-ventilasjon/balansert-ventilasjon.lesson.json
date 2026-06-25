@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "balansert-ventilasjon",
+    "title": "Balansert ventilasjon",
+    "summary": "Tilluft og avtrekk sammen — elektriker kobler aggregat.",
+    "sort_order": 8,
+    "estimated_minutes": 2
+  },
+  "hook": "«VVS har tegnet kanaler og luftmengder — hva er egentlig vår jobb med aggregatet og styringen? De forventer at vi kobler i dag.»",
+  "cases": [
+    {
+      "tag": "Ny bolig · aggregat",
+      "quiz_ref": "VV10",
+      "situation": "Boligaggregat med varmegjenvinning skal monteres i teknisk rom. VVS har planlagt kanaler og luftmengder — du skal koble strøm og styring.",
+      "learner_prompt": "Hva beskriver balansert ventilasjon her?",
+      "wrong_thought": "«Kun avtrekksvifte på bad — resten ordner sprekker.»",
+      "montor_says": "Tilluft og avtrekk koordinert — det er balansert. Du kobler aggregat, sikring og styring etter tegning. Luftmengde og kanaldim er VVS — ikke det du regner på ELE3030. Spørsmålet tester om du vet hvem som eier hva, ikke om du kan fylle ut en kanaltabell. Aggregatet er ditt — kanalnettet er deres.",
+      "exam_trap": {
+        "title": "«Elektriker dimensjonerer kanal i m³/h»",
+        "text": "Modulgrense. Din rolle er kobling og systemforståelse — ikke VVS-tabeller. Spørsmålet skiller hvem som eier kanal og luftmengde."
+      }
+    }
+  ],
+  "takeaway": [
+    "Balansert = tilluft + avtrekk",
+    "Luftmengde → VVS",
+    "Du kobler aggregat — ikke kanalnett"
+  ]
+}

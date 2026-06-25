@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "vifte-feilsoking",
+    "title": "Feilsøk avtrekksvifte",
+    "summary": "Spenning og bryter før ny vifte.",
+    "sort_order": 16,
+    "estimated_minutes": 2
+  },
+  "hook": "«Viften på badet er død — vi trenger vel ikke luftskifte uansett, vi dusjer sjelden om vinteren uansett.»",
+  "cases": [
+    {
+      "tag": "Bad · vifte · feilsøk nå",
+      "quiz_ref": "VV18",
+      "situation": "Avtrekksvifte på badet er helt stille. Eier vil utsette reparasjon — vasker sjelden og mener de «trenger vel ikke luftskifte uansett» om vinteren.",
+      "learner_prompt": "Første steg elektrisk før du bestiller ny vifte til kunden?",
+      "wrong_thought": "«Mål luftmengde med anemometer før vi sjekker strøm til motoren.»",
+      "montor_says": "Sjekk sikring, bryter og spenning til motor — systematisk før du bytter vifte. Er det tidsstyring eller fuktføler som stopper den? m³/h og COP hører ikke hit. Her er det klassisk feilsøk: strøm og styring før nytt utstyr, ikke luftmåling med anemometer.",
+      "exam_trap": {
+        "title": "«Reset KNX-gateway»",
+        "text": "Bus er distraktor. Symptom → spenning → styring — klassisk feilsøk. Mål strøm til motor før du bestiller ny vifte til kunden."
+      }
+    }
+  ],
+  "takeaway": [
+    "Stille vifte → sjekk spenning først",
+    "m³/h → VVS",
+    "Strøm og styring før ny vifte — pensum"
+  ]
+}

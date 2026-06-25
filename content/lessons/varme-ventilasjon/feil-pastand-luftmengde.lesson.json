@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "feil-pastand-luftmengde",
+    "title": "Feil påstand om luftmengde",
+    "summary": "Elektriker dimensjonerer ikke m³/h for aggregat.",
+    "sort_order": 17,
+    "estimated_minutes": 2
+  },
+  "hook": "«På prøven: hvilken påstand er feil? — du må vite hvem som gjør hva, ikke bare hva som høres faglig ut.»",
+  "cases": [
+    {
+      "tag": "Eksamen · påstand",
+      "quiz_ref": "VV19",
+      "situation": "Montøren spør deg: «Hvilken påstand om ventilasjon er feil? Elektriker dimensjonerer alltid luftmengde i m³/h for boligaggregat.» Du skal svare før du går videre på befaringen.",
+      "learner_prompt": "Er den feil?",
+      "wrong_thought": "«Ja, det er jo ventilasjon — vi må regne luft.»",
+      "montor_says": "Den er feil. Luftmengde og kanal dimensjoneres av VVS — ikke elektriker på pensum. Du kjenner balansert ventilasjon og kobler aggregat — du eier ikke m³/h-tabellen. På prøven er det slike påstander som skiller modulgrense fra faglig stolthet. Si det høyt — det er riktig svar.",
+      "exam_trap": {
+        "title": "«Gulvvarme krever aldri gulvføler»",
+        "text": "Feil påstand-type: C er feil, ikke B. Les hvem som eier oppgaven — elektriker kobler aggregat, VVS eier m³/h."
+      }
+    }
+  ],
+  "takeaway": [
+    "m³/h for aggregat → VVS",
+    "Elektriker kobler — dimensjonerer ikke kanal",
+    "Feil påstand = les hvem som eier oppgaven"
+  ]
+}

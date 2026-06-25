@@ -1,0 +1,11 @@
+-- Pilot: Varmeprinsipper — document_v2 vertical slice
+--
+-- STEG 1: Kjør migrering (én gang):
+--   supabase/migrations/20250614110000_lesson_content_document.sql
+--
+-- STEG 2: Kjør seed (regenerer med npm run lessons:generate):
+--   supabase/seed/generated/varme-ventilasjon_lessons_document.sql
+--
+-- STEG 3: Verifiser:
+--   SELECT slug, content_hash, jsonb_array_length(content_document->'sections') AS sections
+--   FROM lessons WHERE slug = 'varmeprinsipper';

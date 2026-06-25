@@ -1,0 +1,10 @@
+{
+  "slug": "varme-ventilasjon",
+  "title": "Varme og ventilasjon",
+  "description": "Varmeprinsipper, elektrisk oppvarming, ventilasjon, styring og feilsøking — ELE3030-nivå.",
+  "sort_order": 15,
+  "exam_weight": 0.03,
+  "phase": 2,
+  "content_version": "2.0.0",
+  "competence_refs": ["K05", "K06", "K08"]
+}

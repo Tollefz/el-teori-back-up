@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "gulvvarme-bad",
+    "title": "Gulvvarme i bad — hele systemet",
+    "summary": "Kabel, termostat med gulvføler og såle — ikke bare kabel i gulv.",
+    "sort_order": 5,
+    "estimated_minutes": 2
+  },
+  "hook": "«Vi skal ha gulvvarme under flis — hva trenger vi egentlig, og er termostat bare tilvalg?»",
+  "cases": [
+    {
+      "tag": "Nytt bad",
+      "quiz_ref": "VV07",
+      "situation": "Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt.",
+      "learner_prompt": "Hva sier du?",
+      "wrong_thought": "«Kabel i gulv og ferdig — termostat er bare tilvalg for komfort.»",
+      "montor_says": "Du trenger kabel etter produsent, termostat med gulvføler, og riktig såle og isolasjon under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring regner du når anlegget er planlagt — her handler det om hele systemet under flis, ikke bare én rull kabel.",
+      "exam_trap": {
+        "title": "«Panelovn under servant — enklere enn gulv»",
+        "text": "Spørsmålet handler om gulvvarme under flis — ikke veggovn i våtrom. Prøven tester om du ser kabel, føler og såle som én pakke."
+      }
+    }
+  ],
+  "takeaway": [
+    "Bad: kabel + termostat + gulvføler + såle",
+    "Termostat er standard — ikke valgfritt",
+    "Hele systemet under flis — ikke bare kabel"
+  ]
+}

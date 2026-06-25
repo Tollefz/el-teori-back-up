@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "gulvfoler-mangler",
+    "title": "Gulvføler mangler",
+    "summary": "Romføler alene holder sjelden for gulvvarme.",
+    "sort_order": 10,
+    "estimated_minutes": 2
+  },
+  "hook": "«Gulvet blir skikkelig varmt, men lufta føles grei — er noe galt med kabelen, eller er det styringen?»",
+  "cases": [
+    {
+      "tag": "Bad · gulvvarme · føler",
+      "quiz_ref": "VV12",
+      "situation": "Gulvvarme er koblet med kun romtermostat i vegg — ingen gulvføler. Eier klager over for varmt gulv under dusjen, men lufta føles grei.",
+      "learner_prompt": "Hva er sannsynlig årsak til for varmt gulv?",
+      "wrong_thought": "«Skru opp watt på kursen — da jevner det seg i gulvet.»",
+      "montor_says": "Gulvføler eller begrensning mangler. Romføler måler lufta — den kan være fornøyd mens gulvet koker. Gulvvarme trenger regulering mot gulvtemp, ikke bare romtemp. Sjekk om produsent krever føler i gulvet før du roter med effekt — det er ofte der feilen ligger på bad.",
+      "exam_trap": {
+        "title": "«KNX-scene løser badet»",
+        "text": "Bus-styring er distraktor. Problemet er føler — det tester de ofte når gulvet er for varmt og lufta føles grei under dusjen."
+      }
+    }
+  ],
+  "takeaway": [
+    "Gulvvarme → gulvføler",
+    "Romføler alene er ofte for lite",
+    "Sjekk produsentkrav før du endrer effekt på prøven"
+  ]
+}

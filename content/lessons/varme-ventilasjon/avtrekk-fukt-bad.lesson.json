@@ -1,0 +1,31 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "avtrekk-fukt-bad",
+    "title": "Avtrekk og fukt på bad",
+    "summary": "Mekanisk avtrekk — fukt ut, tilluft inn.",
+    "sort_order": 7,
+    "estimated_minutes": 2
+  },
+  "hook": "«Speilet dugger og det lufter mugg i hjørnet — vi har bare lite vindu, men det har alltid «gått fint».»",
+  "cases": [
+    {
+      "tag": "Bad · fukt",
+      "quiz_ref": "VV09",
+      "situation": "Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier har prøvd å «lufte» med dør til gangen.",
+      "learner_prompt": "Hva er ditt mest relevante tiltak som elektriker?",
+      "wrong_thought": "«Regn luftmengde i m³/h — det er vår jobb.»",
+      "montor_says": "Mekanisk avtrekk koblet riktig — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra feil steder. Du dimensjonerer ikke kanalnett — du får avtrekket til å virke og luftveien inn. Når det er på plass, kan du koble tidsstyring eller fuktføler hvis kunden vil det.",
+      "exam_trap": {
+        "title": "«Tilluft er unødvendig med kraftig avtrekk»",
+        "text": "Avtrekk uten luftvei inn gir dårlig funn og trekker luft fra feil rom. Prøven vil ha begge deler — mekanisk avtrekk og tilluft."
+      }
+    }
+  ],
+  "takeaway": [
+    "Avtrekk + tilluft — fukt ut",
+    "m³/h-kanaler → VVS"
+  ]
+}

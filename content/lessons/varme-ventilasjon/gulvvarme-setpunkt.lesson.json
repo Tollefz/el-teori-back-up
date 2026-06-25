@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "gulvvarme-setpunkt",
+    "title": "Gulvvarme og setpunkt",
+    "summary": "Romtemp over setpunkt — ingen call for varme.",
+    "sort_order": 14,
+    "estimated_minutes": 2
+  },
+  "hook": "«Gulvvarmen virker ikke — badet er kaldt! Termostaten står på 20, men det føles kaldt under føttene.»",
+  "cases": [
+    {
+      "tag": "Bad · klage · setpunkt",
+      "quiz_ref": "VV16",
+      "situation": "Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — men han sier badet «føles kaldt».",
+      "learner_prompt": "Hva er første vurdering?",
+      "wrong_thought": "«Kabelbrudd — bestill nytt gulv og riv flis med en gang.»",
+      "montor_says": "Termostaten har nådd setpunkt — normal regulering. Sjekk tidsprogram og føler før du bestiller ny kabel. Feilsøk systematisk: er gulvføler riktig plassert, er det nattesenking, er det fukt som påvirker føleren? Ikke dyrt utskiftning med én gang — dette er ofte styring, ikke kabelbrudd under flis.",
+      "exam_trap": {
+        "title": "«Regn Ib — sikring for liten»",
+        "text": "Dimensjonering er distraktor. Symptom: temp over setpunkt → ingen behov for varme. Sjekk program og føler før du mistenker kabelbrudd under flis."
+      }
+    }
+  ],
+  "takeaway": [
+    "Over setpunkt → ingen call",
+    "Sjekk føler og program før kabel",
+    "Ofte styring — ikke kabelbrudd på prøven"
+  ]
+}

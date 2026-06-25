@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "integrert-bad-styring",
+    "title": "Styring bad — varme og avtrekk",
+    "summary": "Tidsprogram og vifte ved behov — ikke max drift døgnet rundt.",
+    "sort_order": 18,
+    "estimated_minutes": 2
+  },
+  "hook": "«Nytt bad med gulvvarme og avtrekk — eier vil ha lavt forbruk og godt inneklima uten fancy bus.»",
+  "cases": [
+    {
+      "tag": "Nytt bad · styring",
+      "quiz_ref": "VV20",
+      "situation": "800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft — og uten at du skal regne kWh for hele året.",
+      "learner_prompt": "Beste tiltak uten regning?",
+      "wrong_thought": "«KNX-programmering er påkrevd for bad med gulvvarme og avtrekk.»",
+      "montor_says": "Fornuftig styring er poenget her — tidsprogram på gulvvarme og avtrekksvifte ved behov eller fukt, ikke full drift døgnet rundt. Senk når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. KNX, kanaldim og COP er distraktorer på prøven — enkel klokke og fuktføler er nok.",
+      "exam_trap": {
+        "title": "«Regn kanal 160 mm først»",
+        "text": "Integrert scenario — velg styring, ikke VVS eller bus. Tidsprogram og fuktstyring er riktig nivå for bad med gulvvarme og avtrekk sammen."
+      }
+    }
+  ],
+  "takeaway": [
+    "Tidsprogram gulv + vifte ved behov",
+    "Ikke max drift 24/7",
+    "Enkel klokke og fuktføler er nok"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "varmegjenvinner-vsd-vp",
+    "title": "Varmegjenvinner vs varmepumpe",
+    "summary": "Gjenvinner flytter varme i lufta — varmepumpe er annet system.",
+    "sort_order": 9,
+    "estimated_minutes": 2
+  },
+  "hook": "«Er varmegjenvinneren det samme som varmepumpa på taket — begge varmer jo huset, ikke sant? Kunden blander dem ofte.»",
+  "cases": [
+    {
+      "tag": "Stue · spørsmål · system",
+      "quiz_ref": "VV11",
+      "situation": "Kunden peker på aggregat i teknisk rom og varmepumpe på taket og lurer på om de gjør samme jobb og om begge «varmer huset».",
+      "learner_prompt": "Hva sier du?",
+      "wrong_thought": "«Begge har COP og varmer — samme type anlegg for oss.»",
+      "montor_says": "Nei. Varmegjenvinner tar varme fra avtrekksluft og gir den til tilluft — i ventilasjonen. Varmepumpe er eget system med kuldekjøring og egen styring. Ikke forveksle dem på prøven — spørsmålet tester systemforståelse, ikke COP-regning. To maskiner, to oppgaver — si det tydelig til kunden.",
+      "exam_trap": {
+        "title": "«Gjenvinner slår av behov for oppvarming»",
+        "text": "Den reduserer tap — erstatter ikke all varme. COP-regning hører ikke hit. To ulike systemer med ulike oppgaver — ikke samme maskin."
+      }
+    }
+  ],
+  "takeaway": [
+    "Gjenvinner = varme mellom luftstrømmer",
+    "Varmepumpe = eget system",
+    "To maskiner — to ulike oppgaver på prøven"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "nattesenking-termostat",
+    "title": "Nattesenking på termostat",
+    "summary": "Lavere setpunkt om natten — spar uten å fryse om morgenen.",
+    "sort_order": 12,
+    "estimated_minutes": 2
+  },
+  "hook": "«Vi holder 22 grader hele døgnet — jeg svetter om natten og vil spare uten å fryse om morgenen.»",
+  "cases": [
+    {
+      "tag": "Stue · gammel termostat · natt",
+      "quiz_ref": "VV14",
+      "situation": "Gammel termostat uten klokke. 22 °C døgnet rundt. Eier vil spare uten morgenfrost og uten å bytte hele varmeanlegget.",
+      "learner_prompt": "Hva foreslår du?",
+      "wrong_thought": "«Lavere watt på ovn — da brukes mindre strøm automatisk om natten.»",
+      "montor_says": "Bytt til programmerbar termostat med nattesenking. Lavere setpunkt når dere sover — komfort tilbake før dere står opp. Watt på ovnen endres ikke — styringen gjør jobben. Det er akkurat dette type spørsmål tester: fornuftig regulering, ikke ny fysikk eller lavere effekt på ovnen selv.",
+      "exam_trap": {
+        "title": "«Regn kWh for uka først»",
+        "text": "Regning er modulgrense. Spørsmålet handler om styring — ikke kWh for uka. Nattesenking med programmerbar termostat er svaret de vil ha."
+      }
+    }
+  ],
+  "takeaway": [
+    "Nattesenking sparer uten ny ovn",
+    "Programmerbar termostat — ikke lavere watt",
+    "Styringen gjør jobben — ikke ny fysikk på prøven"
+  ]
+}

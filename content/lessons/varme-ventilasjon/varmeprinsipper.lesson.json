@@ -1,0 +1,56 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "varmeprinsipper",
+    "title": "Varmeprinsipper og energi i bygg",
+    "summary": "Vindu, dør og gulvvarme — slik en montør forklarer det på befaring.",
+    "sort_order": 1,
+    "estimated_minutes": 4
+  },
+  "hook": "«Hei — vi har 2000 W ovn i stua, den går for fullt, men ved vinduet er det kaldt. Kan dere komme?»",
+  "cases": [
+    {
+      "tag": "Stue · vindu",
+      "quiz_ref": "VV01",
+      "situation": "Du er på befaring. Ovnen står midt i stua, langt fra vinduet. Kunden peker: «Se der — iskaldt, selv om ovnen går på fullt.»",
+      "learner_prompt": "Hva ville du sjekket først?",
+      "wrong_thought": "«Da trenger dere større ovn.»",
+      "montor_says": "Nei — ovnen gjør jobben sin. Den varmer lufta, og varm luft stiger. Men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.",
+      "exam_trap": {
+        "title": "«Skru bare opp watt — da blir det varmt nok»",
+        "text": "Det du nettopp så — varmetap ved vindu, ikke for liten ovn. Akkurat dette møter du på prøven."
+      }
+    },
+    {
+      "tag": "Ytre dør · vinterkveld",
+      "quiz_ref": "VV02",
+      "situation": "Videre på samme jobb: ytterdøra står på gløtt. Ovnen går fortsatt på full effekt. Kunden sier: «Varmen bare forsvinner ut.»",
+      "learner_prompt": "Hva sier du til kunden?",
+      "wrong_thought": "«Skru opp litt til — da blir det fint.»",
+      "montor_says": "Steng døra først. Nå kaster dere varme rett ut — ovnen klarer aldri å holde følge. Når døra er stengt, kan vi snakke om om ovnen går for hardt.",
+      "exam_trap": {
+        "title": "«Regn kWh eller bytt til varmepumpe»",
+        "text": "Prøven vil at du stopper tapet. Steng dør og vindu — akkurat som her."
+      }
+    },
+    {
+      "tag": "Gulvvarme vs ovn",
+      "quiz_ref": "VV03",
+      "situation": "Kunden peker mot badet: «Vi har gulvvarme her og ovn i stua. Hvorfor føles de så forskjellig?»",
+      "learner_prompt": "Hva tror du er grunnen?",
+      "wrong_thought": "«Watt er watt — det er bare effekten som teller.»",
+      "montor_says": "Gulvvarmen varmer gjennom flis og gulv — varmen ledes opp i føttene dine. Ovnen varmer lufta som sirkulerer rundt. Samme rom, helt annen følelse. Det er ikke watt-en som er feil — det er hvordan varmen kommer fram.",
+      "exam_trap": {
+        "title": "«Gulvvarme varmer med konveksjon»",
+        "text": "Kjernen på prøven: gulv = ledning, ovn = luft. Det forklarte vi nettopp."
+      }
+    }
+  ],
+  "takeaway": [
+    "Ovn varmer luft — vindu slipper den ut",
+    "Steng dør og vindu før du skrur opp",
+    "Gulv = ledning · Ovn = luft"
+  ]
+}

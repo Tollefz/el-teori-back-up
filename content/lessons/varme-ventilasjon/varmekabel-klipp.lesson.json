@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "locale": "nb-NO",
+  "format": "befaring",
+  "lesson": {
+    "slug": "varmekabel-klipp",
+    "title": "Varmekabel — klipp og skjøt",
+    "summary": "Kabel klippes ikke for å passe — følg produsent.",
+    "sort_order": 3,
+    "estimated_minutes": 2
+  },
+  "hook": "Lærlingen viser kabelen: «Jeg klippet den kortere — passet bedre i gulvet. IP44-boks er jo tett.»",
+  "cases": [
+    {
+      "tag": "Bad · gulv · klipp",
+      "quiz_ref": "VV05",
+      "situation": "Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning.",
+      "learner_prompt": "Hva sier du til lærlingen om klipp?",
+      "wrong_thought": "«IP44-boks i gulvet er jo tett nok for skjøten.»",
+      "montor_says": "Nei — varmekabel klipper du ikke for å «passe». Da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller bruk skjøt produsenten godkjenner etter normen for varmekabel. Vanlig boks i gulvet holder ikke — IP-klasse løser ikke ulovlig klipp. Dette er sikkerhet, ikke snarvei i gulvet.",
+      "exam_trap": {
+        "title": "«Regn Ib på nytt etter kortere kabel»",
+        "text": "Dimensjonering løser ikke at klipping i seg selv er feil. Dette er klassisk på prøven — produsent og lengde, ikke Ib eller snarvei."
+      }
+    }
+  ],
+  "takeaway": [
+    "Varmekabel klippes ikke uten godkjenning",
+    "Riktig lengde eller godkjent skjøt",
+    "Sikkerhet — ikke snarvei i gulvet på prøven"
+  ]
+}
