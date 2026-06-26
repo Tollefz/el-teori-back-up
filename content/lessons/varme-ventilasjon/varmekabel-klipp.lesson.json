@@ -14,19 +14,18 @@
     {
       "tag": "Bad · gulv · klipp",
       "quiz_ref": "VV05",
-      "situation": "Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning.",
+      "situation": "Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning — flisleggeren står i gangen med flis og venter.",
       "learner_prompt": "Hva sier du til lærlingen om klipp?",
-      "wrong_thought": "«IP44-boks i gulvet er jo tett nok for skjøten.»",
-      "montor_says": "Nei — varmekabel klipper du ikke for å «passe». Da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller bruk skjøt produsenten godkjenner etter normen for varmekabel. Vanlig boks i gulvet holder ikke — IP-klasse løser ikke ulovlig klipp. Dette er sikkerhet, ikke snarvei i gulvet.",
+      "wrong_thought": "«IP44-boks i gulvet er jo tett nok — flisleggeren kan legge når skjøten er inne.»",
+      "montor_says": "Nei. Varmekabel klipper du ikke for å passe — da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller skjøt etter produsent og norm for varmekabel. Vanlig boks i gulvet godkjenner ikke klipp — flisleggeren venter, men dette må rettes først.",
       "exam_trap": {
         "title": "«Regn Ib på nytt etter kortere kabel»",
-        "text": "Dimensjonering løser ikke at klipping i seg selv er feil. Dette er klassisk på prøven — produsent og lengde, ikke Ib eller snarvei."
+        "text": "På prøven: klipping er feil uansett Ib — riktig lengde eller godkjent skjøt, ikke snarvei."
       }
     }
   ],
   "takeaway": [
-    "Varmekabel klippes ikke uten godkjenning",
-    "Riktig lengde eller godkjent skjøt",
-    "Sikkerhet — ikke snarvei i gulvet på prøven"
+    "Varmekabel klippes ikke uten produsentgodkjenning i gulv",
+    "Vanlig boks i gulvet godkjenner ikke klipp av kabel"
   ]
 }

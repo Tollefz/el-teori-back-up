@@ -9,18 +9,18 @@
     "sort_order": 7,
     "estimated_minutes": 2
   },
-  "hook": "«Speilet dugger og det lufter mugg i hjørnet — vi har bare lite vindu, men det har alltid «gått fint».»",
+  "hook": "«Speilet dugger og det lufter mugg i hjørnet — vi har bare lite vindu, men det har alltid «gått fint» til naboen begynte å klage.»",
   "cases": [
     {
       "tag": "Bad · fukt",
       "quiz_ref": "VV09",
-      "situation": "Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier har prøvd å «lufte» med dør til gangen.",
+      "situation": "Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier peker på det duggede speilet. Han har prøvd å «lufte» med dør til gangen. Naboen klager på lukt og kald trekk fra badet.",
       "learner_prompt": "Hva er ditt mest relevante tiltak som elektriker?",
       "wrong_thought": "«Regn luftmengde i m³/h — det er vår jobb.»",
-      "montor_says": "Mekanisk avtrekk koblet riktig — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra feil steder. Du dimensjonerer ikke kanalnett — du får avtrekket til å virke og luftveien inn. Når det er på plass, kan du koble tidsstyring eller fuktføler hvis kunden vil det.",
+      "montor_says": "Mekanisk avtrekk — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra gangen. Naboen hører viftelyd fra feil rom. Vi kobler og får det til å virke — kanalen er VVS sin del.",
       "exam_trap": {
         "title": "«Tilluft er unødvendig med kraftig avtrekk»",
-        "text": "Avtrekk uten luftvei inn gir dårlig funn og trekker luft fra feil rom. Prøven vil ha begge deler — mekanisk avtrekk og tilluft."
+        "text": "På prøven: avtrekk uten tilluft gir dårlig funn og trekker luft fra feil rom."
       }
     }
   ],

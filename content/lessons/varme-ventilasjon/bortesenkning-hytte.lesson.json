@@ -9,24 +9,23 @@
     "sort_order": 11,
     "estimated_minutes": 2
   },
-  "hook": "«Hytta står tom mye — jeg vil ikke fryse innbo, men strømregninga er brutal. Kan vi senke uten å skade noe?»",
+  "hook": "«Hytta står tom mye — jeg vil ikke fryse innbo og rør, men strømregninga fra forrige vinter er brutal. Kan vi senke uten å skade noe?»",
   "cases": [
     {
       "tag": "Hytta · vinter · bortesenkning",
       "quiz_ref": "VV13",
-      "situation": "Hytta står tom store deler av uken. Full oppvarming hele tiden — eier frykter frostskader på innbo og rør.",
+      "situation": "Hytta står tom store deler av uken. Full oppvarming hele tiden — eier frykter frostskader på innbo og rør. Han viser strømregningen fra forrige vinter og peker på termometeret i stua: 22 °C, ingen er der.",
       "learner_prompt": "Hva anbefaler du?",
       "wrong_thought": "«Bytt ovnmerke — da bruker den mindre uansett temperatur.»",
-      "montor_says": "Programmerbar termostat med bortesenkning — lavere når ingen er der, komfort når dere kommer. Sett et minimum som beskytter bygget, ikke null. Det er styring, ikke nytt merke på ovnen. KNX og fancy bus er overkill for dette spørsmålet — enkel klokke og setpunkt er nok på prøven.",
+      "montor_says": "Programmerbar termostat med bortesenkning. Lavere når hytta står tom, komfort når dere kommer. Sett et minimum som beskytter bygget og rørene — ikke null. Full drift hele uken mens ingen er der, trenger dere ikke — det er det du ser på termometeret nå.",
       "exam_trap": {
         "title": "«KNX for hele hytta først»",
-        "text": "Bus er modulgrense. Enkel tidsstyring er pensum — og nok her. Ikke la KNX bli standard svar når spørsmålet handler om tom hytte om vinteren."
+        "text": "På prøven: enkel klokke og setpunkt for tom hytte — ikke bus-styring."
       }
     }
   ],
   "takeaway": [
     "Tom hytte → senk setpunkt",
-    "Styring før nytt utstyr",
-    "Minimum som beskytter bygget på prøven"
+    "Minimum som beskytter bygget og rørene"
   ]
 }

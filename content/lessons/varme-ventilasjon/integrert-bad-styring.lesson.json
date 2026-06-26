@@ -9,24 +9,23 @@
     "sort_order": 18,
     "estimated_minutes": 2
   },
-  "hook": "«Nytt bad med gulvvarme og avtrekk — eier vil ha lavt forbruk og godt inneklima uten fancy bus.»",
+  "hook": "«Nytt bad med gulvvarme og avtrekk — jeg vil ha lavt forbruk og godt inneklima, men ikke noe fancy.»",
   "cases": [
     {
       "tag": "Nytt bad · styring",
       "quiz_ref": "VV20",
-      "situation": "800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft — og uten at du skal regne kWh for hele året.",
+      "situation": "800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft. Speilet dugger etter morgendusj — «bare noe enkelt som virker», sier han.",
       "learner_prompt": "Beste tiltak uten regning?",
-      "wrong_thought": "«KNX-programmering er påkrevd for bad med gulvvarme og avtrekk.»",
-      "montor_says": "Fornuftig styring er poenget her — tidsprogram på gulvvarme og avtrekksvifte ved behov eller fukt, ikke full drift døgnet rundt. Senk når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. KNX, kanaldim og COP er distraktorer på prøven — enkel klokke og fuktføler er nok.",
+      "wrong_thought": "«Gulvvarme og vifte på hele døgnet — da slipper dere tenke på det og lufta er alltid fin.»",
+      "montor_says": "Tidsprogram på gulvvarme og avtrekk ved fukt — ikke full drift døgnet rundt. Senk gulvet når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. Gulv og vifte trenger ikke gå samtidig hele døgnet — det er det du ser på det duggede speilet.",
       "exam_trap": {
         "title": "«Regn kanal 160 mm først»",
-        "text": "Integrert scenario — velg styring, ikke VVS eller bus. Tidsprogram og fuktstyring er riktig nivå for bad med gulvvarme og avtrekk sammen."
+        "text": "På prøven: tidsprogram og fuktstyring for bad med gulvvarme og avtrekk — ikke kanaldim, bus eller COP."
       }
     }
   ],
   "takeaway": [
-    "Tidsprogram gulv + vifte ved behov",
-    "Ikke max drift 24/7",
-    "Enkel klokke og fuktføler er nok"
+    "Gulv senkes · vifte ved fukt",
+    "Ikke max drift 24/7 — gulv og vifte hver for seg"
   ]
 }

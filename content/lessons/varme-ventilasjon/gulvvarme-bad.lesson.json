@@ -14,13 +14,13 @@
     {
       "tag": "Nytt bad",
       "quiz_ref": "VV07",
-      "situation": "Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt.",
+      "situation": "Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt — «flis blir jo varm uansett når kabelen er der».",
       "learner_prompt": "Hva sier du?",
       "wrong_thought": "«Kabel i gulv og ferdig — termostat er bare tilvalg for komfort.»",
-      "montor_says": "Du trenger kabel etter produsent, termostat med gulvføler, og riktig såle og isolasjon under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring regner du når anlegget er planlagt — her handler det om hele systemet under flis, ikke bare én rull kabel.",
+      "montor_says": "Kabel etter produsent, termostat med gulvføler, og riktig såle under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring tar vi når anlegget er planlagt — her handler det om hele pakken under flis, ikke bare én rull kabel.",
       "exam_trap": {
         "title": "«Panelovn under servant — enklere enn gulv»",
-        "text": "Spørsmålet handler om gulvvarme under flis — ikke veggovn i våtrom. Prøven tester om du ser kabel, føler og såle som én pakke."
+        "text": "På prøven: gulvvarme under flis = kabel, føler og såle — ikke veggovn i våtrom."
       }
     }
   ],

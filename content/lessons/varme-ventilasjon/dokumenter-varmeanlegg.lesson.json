@@ -9,24 +9,23 @@
     "sort_order": 6,
     "estimated_minutes": 2
   },
-  "hook": "I bilen sier lærlingen: «Tåler vel 10 A kurs? 2000 W pluss 500 W gulvvarme…» — skjemaet venter på oss før vi drar.",
+  "hook": "Eieren rekker deg skjemaet: «Kan dere fylle ut dette før dere drar? Lærlingen sa noe om 10 A kurs…»",
   "cases": [
     {
       "tag": "Hytta · etter jobb",
       "quiz_ref": "VV08",
-      "situation": "Dere har montert 2000 W panelovn i stue og 500 W gulvvarme i bad. Skjemaet skal fylles ut før dere drar — lærlingen vil regne sikring først.",
+      "situation": "Dere har montert 2000 W panelovn i stue og 500 W gulvvarme i bad. Verktøyet er i bilen — lærlingen vil regne sikring først. Eieren venter ved døra med skjemaet i hånda.",
       "learner_prompt": "Hva dokumenterer du først?",
-      "wrong_thought": "«Full Ib-beregning først — det er hovedjobben på skjemaet.»",
-      "montor_says": "Nei — skriv hva som er montert: systemtype, effekt, termostat og føler. Dimensjonering og Ib er egen del av pensum. Her skal du vise hva kunden faktisk har fått — ikke regne deg fram til sikring før du har dokumentert anlegget ordentlig. Skjemaet skal speile virkeligheten på hytta.",
+      "wrong_thought": "«Full Ib-beregning først — det er det viktigste på skjemaet når effekten er oppgitt.»",
+      "montor_says": "Nei — skriv hva som er montert: systemtype, effekt, termostat og føler. Skjemaet skal speile det som står på hytta — ovn i stue, gulvvarme i bad. Ib og dimensjonering gjør du når anlegget er dokumentert — eieren får kvittering når dette er fylt ut.",
       "exam_trap": {
         "title": "«COP på varmepumpe først»",
-        "text": "Modulgrense. Spørsmålet handler om dokumentasjon av det dere monterte — ikke regning eller COP på varmepumpe."
+        "text": "På prøven: dokumenter type, effekt og føler — ikke COP eller Ib-regning på dette skjemaet."
       }
     }
   ],
   "takeaway": [
     "Dokumenter type, effekt og føler",
-    "Dimensjonering er egen del av pensum",
-    "Skjema speiler det som er montert"
+    "Skjema speiler det som er montert på hytta"
   ]
 }

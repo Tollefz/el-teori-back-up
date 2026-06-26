@@ -17,10 +17,10 @@
       "situation": "Du er på befaring. Ovnen står midt i stua, langt fra vinduet. Kunden peker: «Se der — iskaldt, selv om ovnen går på fullt.»",
       "learner_prompt": "Hva ville du sjekket først?",
       "wrong_thought": "«Da trenger dere større ovn.»",
-      "montor_says": "Nei — ovnen gjør jobben sin. Den varmer lufta, og varm luft stiger. Men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.",
+      "montor_says": "Nei — ovnen gjør jobben sin. Varm luft stiger, men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.",
       "exam_trap": {
         "title": "«Skru bare opp watt — da blir det varmt nok»",
-        "text": "Det du nettopp så — varmetap ved vindu, ikke for liten ovn. Akkurat dette møter du på prøven."
+        "text": "På prøven: varmetap ved vindu slår «for liten ovn»."
       }
     },
     {
@@ -32,7 +32,7 @@
       "montor_says": "Steng døra først. Nå kaster dere varme rett ut — ovnen klarer aldri å holde følge. Når døra er stengt, kan vi snakke om om ovnen går for hardt.",
       "exam_trap": {
         "title": "«Regn kWh eller bytt til varmepumpe»",
-        "text": "Prøven vil at du stopper tapet. Steng dør og vindu — akkurat som her."
+        "text": "På prøven: steng dør og vindu før du regner eller bytter anlegg."
       }
     },
     {
@@ -44,7 +44,7 @@
       "montor_says": "Gulvvarmen varmer gjennom flis og gulv — varmen ledes opp i føttene dine. Ovnen varmer lufta som sirkulerer rundt. Samme rom, helt annen følelse. Det er ikke watt-en som er feil — det er hvordan varmen kommer fram.",
       "exam_trap": {
         "title": "«Gulvvarme varmer med konveksjon»",
-        "text": "Kjernen på prøven: gulv = ledning, ovn = luft. Det forklarte vi nettopp."
+        "text": "På prøven: gulv = ledning, ovn = luft. Ikke konveksjon for gulvvarme."
       }
     }
   ],

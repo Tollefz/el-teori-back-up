@@ -14,13 +14,13 @@
     {
       "tag": "Stue · panelovn",
       "quiz_ref": "VV04",
-      "situation": "2000 W panelovn på vegg. Gardinstoffet ligger femten centimeter fra ovnstoppen — nesten inntil. Kunden sier det har «alltid vært sånn» og vil at du sjekker om sikringen er for liten.",
+      "situation": "2000 W panelovn på vegg. Gardinstoffet ligger femten centimeter fra ovnstoppen — nesten inntil. Kunden sier det har «alltid vært sånn» og vil at du sjekker om sikringen er for liten før du sier noe om gardinen.",
       "learner_prompt": "Hva er det første du gjør?",
       "wrong_thought": "«Regn Ib og sjekk sikringa.»",
       "montor_says": "Se på avstanden — ikke sikringa. Dette brenner om stoffet faller inn eller ligger inntil. Flytt gardin eller ovn etter det produsenten krever. Jeg dokumenterer funnet og sier det rett ut: «ti år» er ikke argument når det er så tett. Dimensjonering tar vi etterpå — hvis det i det hele tatt trengs.",
       "exam_trap": {
         "title": "«Skru ned til 500 W — da er det trygt»",
-        "text": "Lavere effekt gjør ikke gardinen trygg. Prøven tester om du ser brannfaren først — avstand og brennbart materiale, ikke watt."
+        "text": "På prøven: avstand og brennbart materiale — ikke lavere watt. Brannfaren kommer før dimensjonering."
       }
     }
   ],

@@ -9,24 +9,23 @@
     "sort_order": 8,
     "estimated_minutes": 2
   },
-  "hook": "«VVS har tegnet kanaler og luftmengder — hva er egentlig vår jobb med aggregatet og styringen? De forventer at vi kobler i dag.»",
+  "hook": "Lærlingen peker på aggregatet i teknisk rom: «Er ikke balansert ventilasjon bare avtrekk på bad?»",
   "cases": [
     {
       "tag": "Ny bolig · aggregat",
       "quiz_ref": "VV10",
-      "situation": "Boligaggregat med varmegjenvinning skal monteres i teknisk rom. VVS har planlagt kanaler og luftmengder — du skal koble strøm og styring.",
-      "learner_prompt": "Hva beskriver balansert ventilasjon her?",
-      "wrong_thought": "«Kun avtrekksvifte på bad — resten ordner sprekker.»",
-      "montor_says": "Tilluft og avtrekk koordinert — det er balansert. Du kobler aggregat, sikring og styring etter tegning. Luftmengde og kanaldim er VVS — ikke det du regner på ELE3030. Spørsmålet tester om du vet hvem som eier hva, ikke om du kan fylle ut en kanaltabell. Aggregatet er ditt — kanalnettet er deres.",
+      "situation": "Boligaggregat med varmegjenvinning i teknisk rom. Du ser både tillufts- og avtrekksrør inn til enheten — merket TILLUFT og AVTREKK. VVS står i døra med tegningen og venter på at strøm og styring skal kobles.",
+      "learner_prompt": "Hva er balansert ventilasjon her?",
+      "wrong_thought": "«Avtrekksvifte på bad — resten ordner sprekker i veggen, dør under og vindu.»",
+      "montor_says": "Nei. Balansert betyr tilluft og avtrekk styrt sammen — begge deler inn i aggregatet. Se merkingen på røra: du kobler enheten, sikring og styring etter tegning. Kanal og luftmengde har VVS regnet — vi sjekker at enheten får strøm og at styringen svarer.",
       "exam_trap": {
         "title": "«Elektriker dimensjonerer kanal i m³/h»",
-        "text": "Modulgrense. Din rolle er kobling og systemforståelse — ikke VVS-tabeller. Spørsmålet skiller hvem som eier kanal og luftmengde."
+        "text": "På prøven: balansert = tilluft + avtrekk koordinert — du kobler aggregat. m³/h og kanal er VVS."
       }
     }
   ],
   "takeaway": [
-    "Balansert = tilluft + avtrekk",
-    "Luftmengde → VVS",
-    "Du kobler aggregat — ikke kanalnett"
+    "Balansert = tilluft og avtrekk sammen",
+    "Du kobler aggregat — VVS eier kanalnett"
   ]
 }

@@ -5,28 +5,28 @@
   "lesson": {
     "slug": "knx-modulgrense",
     "title": "KNX og enkel termostat",
-    "summary": "Enkel termostat er pensum — KNX er modulgrense.",
+    "summary": "Enkel termostat i hytta — bus er egen jobb.",
     "sort_order": 13,
     "estimated_minutes": 2
   },
-  "hook": "«En kollega sier KNX-termostat er standard i hytte nå — enkel bryter er utdatert og «ikke pensum».»",
+  "hook": "Eieren peker på termostaten: «Lærlingen sa vi burde bytte til KNX — er ikke det standard i hytter nå?»",
   "cases": [
     {
-      "tag": "Prat · lærling · modulgrense",
+      "tag": "Hytta · panelovn",
       "quiz_ref": "VV15",
-      "situation": "Lærlingen har hørt at bus-styring er «påkrevd» i ny bolig. Dere står ved enkel panelovn med bimetall-termostat i hytte uten smart hus.",
-      "learner_prompt": "Hva sier du til lærlingen om pensum?",
-      "wrong_thought": "«Ja — vi må alltid programmere bus for ovn, det er standard nå.»",
-      "montor_says": "Nei. Enkel termostat og viftebryter er normalt pensum på prøven. KNX og DALI er modulgrense — ikke standard krav for panelovn i hytte. Du skal kunne styre varme fornuftig, ikke designe hele busnettet i hvert spørsmål. Bimetall og enkel bryter er fortsatt relevant i pensum.",
+      "situation": "Dere skal sjekke panelovn i hytte uten smart hus. Bimetall-termostat på vegg fungerer. Lærlingen har foreslått KNX til eieren — nå spør eieren om det er riktig.",
+      "learner_prompt": "Hva sier du til eieren?",
+      "wrong_thought": "«Ja — bus er fremtidssikret, vi bør ta det nå.»",
+      "montor_says": "Nei. Her holder enkel termostat — den styrer ovnen greit. KNX er eget prosjekt, ikke noe vi kaster på fordi noen leste det på nett. Viftebryter og bimetall løser dette rommet. Foreslår du bus uten behov, selger du mer enn han trenger.",
       "exam_trap": {
-        "title": "«TEK17 krever KNX i bolig»",
-        "text": "TEK-krav distraktor. Enkel styring er riktig svar når spørsmålet tester modulgrense — ikke hva som er trendy i ny bolig eller hytte."
+        "title": "«KNX-termostat er standard i norsk hytte»",
+        "text": "På prøven: enkel termostat og viftebryter er normal løsning — KNX og DALI er bus-fag, ikke krav for panelovn i hytte."
       }
     }
   ],
   "takeaway": [
-    "Enkel termostat = normalt pensum",
-    "KNX/DALI → modulgrense",
-    "Bimetall og enkel bryter er fortsatt relevant på prøven"
+    "Panelovn i hytte → enkel termostat",
+    "KNX er eget prosjekt — ikke standard her",
+    "Ikke selg bus uten behov"
   ]
 }

@@ -14,19 +14,18 @@
     {
       "tag": "Kjeller · vannrør",
       "quiz_ref": "VV06",
-      "situation": "Uoppvarmet kjeller. Varmekabel på vannrør skal hindre frost. Kunden vil koble den til romtermostaten i stua for å spare en ekstra boks.",
+      "situation": "Uoppvarmet kjeller. Varmekabel på vannrør skal hindre frost. Kunden vil koble den til romtermostaten i stua — «den styrer jo varme i huset». Ute er det plussgrader, inne i kjelleren er det kaldt nok til at røra kan ta skade over natten.",
       "learner_prompt": "Hva svarer du?",
-      "wrong_thought": "«Romtermostat styrer jo varme overalt — da holder det for rør også.»",
-      "montor_says": "Nei. Frost på rør handler om rørtemp — stua kan være varm mens røra fryser i kjelleren. Egen frostføler på røret, koblet riktig. Romtermostat styrer rommet du er i — ikke frostbeskyttelse nede i kjelleren. Det er tre ulike behov — ikke én boks som styrer alt.",
+      "wrong_thought": "«Romtermostat styrer jo varme i huset — da holder det for frostkabel i kjelleren også.»",
+      "montor_says": "Nei — stua kan være varm mens røra fryser i kjelleren. Frost på rør handler om rørtemp, ikke stuetemp. Egen frostføler på røret, koblet riktig. Romtermostaten styrer rommet du er i — ikke frostbeskyttelse nede her.",
       "exam_trap": {
         "title": "«Koble til gulvføler i gangen»",
-        "text": "Gulvvarme er tredje system igjen. Frostkabel = frosttermostat på røret — det skiller de ofte på prøven når kunden vil spare bokser."
+        "text": "På prøven: frostkabel krever frostføler på røret — ikke romtermostat eller gulvføler i gangen."
       }
     }
   ],
   "takeaway": [
     "Frost på rør = egen frostføler",
-    "Romtermostat styrer rom — ikke rør",
     "Tre behov — ikke én boks for alt"
   ]
 }

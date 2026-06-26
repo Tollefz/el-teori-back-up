@@ -9,24 +9,23 @@
     "sort_order": 14,
     "estimated_minutes": 2
   },
-  "hook": "«Gulvvarmen virker ikke — badet er kaldt! Termostaten står på 20, men det føles kaldt under føttene.»",
+  "hook": "«Gulvvarmen virker ikke — badet er kaldt! Termostaten står på 20, men det føles kaldt under føttene, og displayet viser 22.»",
   "cases": [
     {
       "tag": "Bad · klage · setpunkt",
       "quiz_ref": "VV16",
-      "situation": "Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — men han sier badet «føles kaldt».",
+      "situation": "Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — displayet viser at gulvet ikke kaller. Han vil ha ny kabel «med en gang» og truer med å bytte firma.",
       "learner_prompt": "Hva er første vurdering?",
-      "wrong_thought": "«Kabelbrudd — bestill nytt gulv og riv flis med en gang.»",
-      "montor_says": "Termostaten har nådd setpunkt — normal regulering. Sjekk tidsprogram og føler før du bestiller ny kabel. Feilsøk systematisk: er gulvføler riktig plassert, er det nattesenking, er det fukt som påvirker føleren? Ikke dyrt utskiftning med én gang — dette er ofte styring, ikke kabelbrudd under flis.",
+      "wrong_thought": "«Kabelbrudd — bestill nytt gulv, riv flis og legg nytt med en gang.»",
+      "montor_says": "Termostaten viser 22 — den har nådd setpunkt. Gulvet kaller ikke etter mer varme selv om det føles kaldt under føttene. La meg sjekke tidsprogram og følerplassering før vi bestiller ny kabel — riving av flis er siste utvei.",
       "exam_trap": {
         "title": "«Regn Ib — sikring for liten»",
-        "text": "Dimensjonering er distraktor. Symptom: temp over setpunkt → ingen behov for varme. Sjekk program og føler før du mistenker kabelbrudd under flis."
+        "text": "På prøven: romtemp over setpunkt → ingen call. Sjekk program og føler før kabelbrudd."
       }
     }
   ],
   "takeaway": [
     "Over setpunkt → ingen call",
-    "Sjekk føler og program før kabel",
-    "Ofte styring — ikke kabelbrudd på prøven"
+    "Sjekk program og føler før du bestiller kabel"
   ]
 }

@@ -45,33 +45,33 @@ BEGIN
     'Varmeprinsipper og energi i bygg',
     'Vindu, dør og gulvvarme — slik en montør forklarer det på befaring.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Hei — vi har 2000 W ovn i stua, den går for fullt, men ved vinduet er det kaldt. Kan dere komme?»","cases":[{"situation":"Du er på befaring. Ovnen står midt i stua, langt fra vinduet. Kunden peker: «Se der — iskaldt, selv om ovnen går på fullt.»","montor_says":"Nei — ovnen gjør jobben sin. Den varmer lufta, og varm luft stiger. Men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.","tag":"Stue · vindu","quiz_ref":"VV01","learner_prompt":"Hva ville du sjekket først?","wrong_thought":"«Da trenger dere større ovn.»","exam_trap":{"title":"«Skru bare opp watt — da blir det varmt nok»","text":"Det du nettopp så — varmetap ved vindu, ikke for liten ovn. Akkurat dette møter du på prøven."}},{"situation":"Videre på samme jobb: ytterdøra står på gløtt. Ovnen går fortsatt på full effekt. Kunden sier: «Varmen bare forsvinner ut.»","montor_says":"Steng døra først. Nå kaster dere varme rett ut — ovnen klarer aldri å holde følge. Når døra er stengt, kan vi snakke om om ovnen går for hardt.","tag":"Ytre dør · vinterkveld","quiz_ref":"VV02","learner_prompt":"Hva sier du til kunden?","wrong_thought":"«Skru opp litt til — da blir det fint.»","exam_trap":{"title":"«Regn kWh eller bytt til varmepumpe»","text":"Prøven vil at du stopper tapet. Steng dør og vindu — akkurat som her."}},{"situation":"Kunden peker mot badet: «Vi har gulvvarme her og ovn i stua. Hvorfor føles de så forskjellig?»","montor_says":"Gulvvarmen varmer gjennom flis og gulv — varmen ledes opp i føttene dine. Ovnen varmer lufta som sirkulerer rundt. Samme rom, helt annen følelse. Det er ikke watt-en som er feil — det er hvordan varmen kommer fram.","tag":"Gulvvarme vs ovn","quiz_ref":"VV03","learner_prompt":"Hva tror du er grunnen?","wrong_thought":"«Watt er watt — det er bare effekten som teller.»","exam_trap":{"title":"«Gulvvarme varmer med konveksjon»","text":"Kjernen på prøven: gulv = ledning, ovn = luft. Det forklarte vi nettopp."}}],"takeaway":["Ovn varmer luft — vindu slipper den ut","Steng dør og vindu før du skrur opp","Gulv = ledning · Ovn = luft"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Hei — vi har 2000 W ovn i stua, den går for fullt, men ved vinduet er det kaldt. Kan dere komme?»","cases":[{"situation":"Du er på befaring. Ovnen står midt i stua, langt fra vinduet. Kunden peker: «Se der — iskaldt, selv om ovnen går på fullt.»","montor_says":"Nei — ovnen gjør jobben sin. Varm luft stiger, men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.","tag":"Stue · vindu","quiz_ref":"VV01","learner_prompt":"Hva ville du sjekket først?","wrong_thought":"«Da trenger dere større ovn.»","exam_trap":{"title":"«Skru bare opp watt — da blir det varmt nok»","text":"På prøven: varmetap ved vindu slår «for liten ovn». Samme scene som her."}},{"situation":"Videre på samme jobb: ytterdøra står på gløtt. Ovnen går fortsatt på full effekt. Kunden sier: «Varmen bare forsvinner ut.»","montor_says":"Steng døra først. Nå kaster dere varme rett ut — ovnen klarer aldri å holde følge. Når døra er stengt, kan vi snakke om om ovnen går for hardt.","tag":"Ytre dør · vinterkveld","quiz_ref":"VV02","learner_prompt":"Hva sier du til kunden?","wrong_thought":"«Skru opp litt til — da blir det fint.»","exam_trap":{"title":"«Regn kWh eller bytt til varmepumpe»","text":"På prøven: steng dør og vindu før du regner eller bytter anlegg."}},{"situation":"Kunden peker mot badet: «Vi har gulvvarme her og ovn i stua. Hvorfor føles de så forskjellig?»","montor_says":"Gulvvarmen varmer gjennom flis og gulv — varmen ledes opp i føttene dine. Ovnen varmer lufta som sirkulerer rundt. Samme rom, helt annen følelse. Det er ikke watt-en som er feil — det er hvordan varmen kommer fram.","tag":"Gulvvarme vs ovn","quiz_ref":"VV03","learner_prompt":"Hva tror du er grunnen?","wrong_thought":"«Watt er watt — det er bare effekten som teller.»","exam_trap":{"title":"«Gulvvarme varmer med konveksjon»","text":"På prøven: gulv = ledning, ovn = luft. Ikke konveksjon for gulvvarme."}}],"takeaway":["Ovn varmer luft — vindu slipper den ut","Steng dør og vindu før du skrur opp","Gulv = ledning · Ovn = luft"]}'::jsonb,
     '«Hei — vi har 2000 W ovn i stua, den går for fullt, men ved vinduet er det kaldt. Kan dere komme?»
 Stue · vindu
 Du er på befaring. Ovnen står midt i stua, langt fra vinduet. Kunden peker: «Se der — iskaldt, selv om ovnen går på fullt.»
 «Da trenger dere større ovn.»
-Nei — ovnen gjør jobben sin. Den varmer lufta, og varm luft stiger. Men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.
+Nei — ovnen gjør jobben sin. Varm luft stiger, men vinduet slipper varme fortere ut enn det som kommer dit. Større ovn hjelper lite hvis varmen ikke når vinduet — eller du stopper tapet.
 Hva ville du sjekket først?
 «Skru bare opp watt — da blir det varmt nok»
-Det du nettopp så — varmetap ved vindu, ikke for liten ovn. Akkurat dette møter du på prøven.
+På prøven: varmetap ved vindu slår «for liten ovn». Samme scene som her.
 Ytre dør · vinterkveld
 Videre på samme jobb: ytterdøra står på gløtt. Ovnen går fortsatt på full effekt. Kunden sier: «Varmen bare forsvinner ut.»
 «Skru opp litt til — da blir det fint.»
 Steng døra først. Nå kaster dere varme rett ut — ovnen klarer aldri å holde følge. Når døra er stengt, kan vi snakke om om ovnen går for hardt.
 Hva sier du til kunden?
 «Regn kWh eller bytt til varmepumpe»
-Prøven vil at du stopper tapet. Steng dør og vindu — akkurat som her.
+På prøven: steng dør og vindu før du regner eller bytter anlegg.
 Gulvvarme vs ovn
 Kunden peker mot badet: «Vi har gulvvarme her og ovn i stua. Hvorfor føles de så forskjellig?»
 «Watt er watt — det er bare effekten som teller.»
 Gulvvarmen varmer gjennom flis og gulv — varmen ledes opp i føttene dine. Ovnen varmer lufta som sirkulerer rundt. Samme rom, helt annen følelse. Det er ikke watt-en som er feil — det er hvordan varmen kommer fram.
 Hva tror du er grunnen?
 «Gulvvarme varmer med konveksjon»
-Kjernen på prøven: gulv = ledning, ovn = luft. Det forklarte vi nettopp.
+På prøven: gulv = ledning, ovn = luft. Ikke konveksjon for gulvvarme.
 Ovn varmer luft — vindu slipper den ut
 Steng dør og vindu før du skrur opp
 Gulv = ledning · Ovn = luft',
-    '140b5e624194923977928905b87290a18b258f9a5b6c08890aec275bdcd80b81',
+    '72513c72f67470e4a7182acf3f106839fd52d6c34163e7433c7441a1cd2c3263',
     4,
     1,
     TRUE,
@@ -98,18 +98,18 @@ Gulv = ledning · Ovn = luft',
     'Panelovn og brennbart materiale',
     'Gardin for nær ovn — avstand før dimensjonering.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Gardina henger rett over ovnen — den har stått slik i ti år. Er det farlig?»","cases":[{"situation":"2000 W panelovn på vegg. Gardinstoffet ligger femten centimeter fra ovnstoppen — nesten inntil. Kunden sier det har «alltid vært sånn» og vil at du sjekker om sikringen er for liten.","montor_says":"Se på avstanden — ikke sikringa. Dette brenner om stoffet faller inn eller ligger inntil. Flytt gardin eller ovn etter det produsenten krever. Jeg dokumenterer funnet og sier det rett ut: «ti år» er ikke argument når det er så tett. Dimensjonering tar vi etterpå — hvis det i det hele tatt trengs.","tag":"Stue · panelovn","quiz_ref":"VV04","learner_prompt":"Hva er det første du gjør?","wrong_thought":"«Regn Ib og sjekk sikringa.»","exam_trap":{"title":"«Skru ned til 500 W — da er det trygt»","text":"Lavere effekt gjør ikke gardinen trygg. Prøven tester om du ser brannfaren først — avstand og brennbart materiale, ikke watt."}}],"takeaway":["Gardin og ovn — avstand etter produsent","Brann før dimensjonering"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Gardina henger rett over ovnen — den har stått slik i ti år. Er det farlig?»","cases":[{"situation":"2000 W panelovn på vegg. Gardinstoffet ligger femten centimeter fra ovnstoppen — nesten inntil. Kunden sier det har «alltid vært sånn» og vil at du sjekker om sikringen er for liten før du sier noe om gardinen.","montor_says":"Se på avstanden — ikke sikringa. Dette brenner om stoffet faller inn eller ligger inntil. Flytt gardin eller ovn etter det produsenten krever. Jeg dokumenterer funnet og sier det rett ut: «ti år» er ikke argument når det er så tett. Dimensjonering tar vi etterpå — hvis det i det hele tatt trengs.","tag":"Stue · panelovn","quiz_ref":"VV04","learner_prompt":"Hva er det første du gjør?","wrong_thought":"«Regn Ib og sjekk sikringa.»","exam_trap":{"title":"«Skru ned til 500 W — da er det trygt»","text":"På prøven: avstand og brennbart materiale — ikke lavere watt. Brannfaren kommer før dimensjonering."}}],"takeaway":["Gardin og ovn — avstand etter produsent","Brann før dimensjonering"]}'::jsonb,
     '«Gardina henger rett over ovnen — den har stått slik i ti år. Er det farlig?»
 Stue · panelovn
-2000 W panelovn på vegg. Gardinstoffet ligger femten centimeter fra ovnstoppen — nesten inntil. Kunden sier det har «alltid vært sånn» og vil at du sjekker om sikringen er for liten.
+2000 W panelovn på vegg. Gardinstoffet ligger femten centimeter fra ovnstoppen — nesten inntil. Kunden sier det har «alltid vært sånn» og vil at du sjekker om sikringen er for liten før du sier noe om gardinen.
 «Regn Ib og sjekk sikringa.»
 Se på avstanden — ikke sikringa. Dette brenner om stoffet faller inn eller ligger inntil. Flytt gardin eller ovn etter det produsenten krever. Jeg dokumenterer funnet og sier det rett ut: «ti år» er ikke argument når det er så tett. Dimensjonering tar vi etterpå — hvis det i det hele tatt trengs.
 Hva er det første du gjør?
 «Skru ned til 500 W — da er det trygt»
-Lavere effekt gjør ikke gardinen trygg. Prøven tester om du ser brannfaren først — avstand og brennbart materiale, ikke watt.
+På prøven: avstand og brennbart materiale — ikke lavere watt. Brannfaren kommer før dimensjonering.
 Gardin og ovn — avstand etter produsent
 Brann før dimensjonering',
-    '5e646618e88a9a40e42ddc2980f311c403f8e4965150bf5467370ececfe8d1e8',
+    '74bb3d55175362076bfedeccce4c44fa551f7e23c00e86d0a26e2748dc9f9668',
     2,
     2,
     TRUE,
@@ -136,19 +136,19 @@ Brann før dimensjonering',
     'Varmekabel — klipp og skjøt',
     'Kabel klippes ikke for å passe — følg produsent.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"Lærlingen viser kabelen: «Jeg klippet den kortere — passet bedre i gulvet. IP44-boks er jo tett.»","cases":[{"situation":"Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning.","montor_says":"Nei — varmekabel klipper du ikke for å «passe». Da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller bruk skjøt produsenten godkjenner etter normen for varmekabel. Vanlig boks i gulvet holder ikke — IP-klasse løser ikke ulovlig klipp. Dette er sikkerhet, ikke snarvei i gulvet.","tag":"Bad · gulv · klipp","quiz_ref":"VV05","learner_prompt":"Hva sier du til lærlingen om klipp?","wrong_thought":"«IP44-boks i gulvet er jo tett nok for skjøten.»","exam_trap":{"title":"«Regn Ib på nytt etter kortere kabel»","text":"Dimensjonering løser ikke at klipping i seg selv er feil. Dette er klassisk på prøven — produsent og lengde, ikke Ib eller snarvei."}}],"takeaway":["Varmekabel klippes ikke uten godkjenning","Riktig lengde eller godkjent skjøt","Sikkerhet — ikke snarvei i gulvet på prøven"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"Lærlingen viser kabelen: «Jeg klippet den kortere — passet bedre i gulvet. IP44-boks er jo tett.»","cases":[{"situation":"Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning — «den passet perfekt etter klipp, og boksen er jo IP44».","montor_says":"Nei. Varmekabel klipper du ikke for å passe — da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller skjøt etter produsent og norm for varmekabel. Vanlig boks i gulvet godkjenner ikke klipp. IP-klasse hjelper ikke når lengden er feil — ta det opp med lærlingen med en gang.","tag":"Bad · gulv · klipp","quiz_ref":"VV05","learner_prompt":"Hva sier du til lærlingen om klipp?","wrong_thought":"«IP44-boks i gulvet er jo tett nok for skjøten.»","exam_trap":{"title":"«Regn Ib på nytt etter kortere kabel»","text":"På prøven: klipping er feil uansett Ib — riktig lengde eller godkjent skjøt, ikke snarvei."}}],"takeaway":["Varmekabel klippes ikke uten godkjenning","Riktig lengde eller godkjent skjøt","Sikkerhet — ikke snarvei i gulvet"]}'::jsonb,
     'Lærlingen viser kabelen: «Jeg klippet den kortere — passet bedre i gulvet. IP44-boks er jo tett.»
 Bad · gulv · klipp
-Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning.
+Varmekabel skal i gulv. Lærlingen har klippet den og skjøtet i en vanlig koblingsboks uten godkjenning — «den passet perfekt etter klipp, og boksen er jo IP44».
 «IP44-boks i gulvet er jo tett nok for skjøten.»
-Nei — varmekabel klipper du ikke for å «passe». Da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller bruk skjøt produsenten godkjenner etter normen for varmekabel. Vanlig boks i gulvet holder ikke — IP-klasse løser ikke ulovlig klipp. Dette er sikkerhet, ikke snarvei i gulvet.
+Nei. Varmekabel klipper du ikke for å passe — da endrer du motstanden og kan få hotspots i gulvet. Bestill riktig lengde, eller skjøt etter produsent og norm for varmekabel. Vanlig boks i gulvet godkjenner ikke klipp. IP-klasse hjelper ikke når lengden er feil — ta det opp med lærlingen med en gang.
 Hva sier du til lærlingen om klipp?
 «Regn Ib på nytt etter kortere kabel»
-Dimensjonering løser ikke at klipping i seg selv er feil. Dette er klassisk på prøven — produsent og lengde, ikke Ib eller snarvei.
+På prøven: klipping er feil uansett Ib — riktig lengde eller godkjent skjøt, ikke snarvei.
 Varmekabel klippes ikke uten godkjenning
 Riktig lengde eller godkjent skjøt
-Sikkerhet — ikke snarvei i gulvet på prøven',
-    'c64397c68edc72f3e68642a29bf1fe9f2a1e866ce53dc1acd5af733b731b25c9',
+Sikkerhet — ikke snarvei i gulvet',
+    '504c2dc04ccc06ae70e5805f93ccf89926004469b4d41407c558a716a35404d0',
     2,
     3,
     TRUE,
@@ -175,19 +175,19 @@ Sikkerhet — ikke snarvei i gulvet på prøven',
     'Frostkabel og termostat',
     'Frost på rør er ikke romvarme — egen frostføler.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Kan ikke termostaten i stua styre frostkabelen i kjelleren også? Da sparer vi en boks og en føler.»","cases":[{"situation":"Uoppvarmet kjeller. Varmekabel på vannrør skal hindre frost. Kunden vil koble den til romtermostaten i stua for å spare en ekstra boks.","montor_says":"Nei. Frost på rør handler om rørtemp — stua kan være varm mens røra fryser i kjelleren. Egen frostføler på røret, koblet riktig. Romtermostat styrer rommet du er i — ikke frostbeskyttelse nede i kjelleren. Det er tre ulike behov — ikke én boks som styrer alt.","tag":"Kjeller · vannrør","quiz_ref":"VV06","learner_prompt":"Hva svarer du?","wrong_thought":"«Romtermostat styrer jo varme overalt — da holder det for rør også.»","exam_trap":{"title":"«Koble til gulvføler i gangen»","text":"Gulvvarme er tredje system igjen. Frostkabel = frosttermostat på røret — det skiller de ofte på prøven når kunden vil spare bokser."}}],"takeaway":["Frost på rør = egen frostføler","Romtermostat styrer rom — ikke rør","Tre behov — ikke én boks for alt"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Kan ikke termostaten i stua styre frostkabelen i kjelleren også? Da sparer vi en boks og en føler.»","cases":[{"situation":"Uoppvarmet kjeller. Varmekabel på vannrør skal hindre frost. Kunden vil koble den til romtermostaten i stua for å spare en ekstra boks — og peker på termostaten som «allerede styrer varme i huset».","montor_says":"Nei. Frost på rør handler om rørtemp — stua kan være varm mens røra fryser i kjelleren. Egen frostføler på røret, koblet riktig. Romtermostat styrer rommet du er i — ikke frostbeskyttelse nede i kjelleren. Det er to ulike behov, sier du til kunden.","tag":"Kjeller · vannrør","quiz_ref":"VV06","learner_prompt":"Hva svarer du?","wrong_thought":"«Romtermostat styrer jo varme overalt — da holder det for rør også.»","exam_trap":{"title":"«Koble til gulvføler i gangen»","text":"På prøven: frostkabel krever frostføler på røret — ikke romtermostat eller gulvføler i gangen."}}],"takeaway":["Frost på rør = egen frostføler","Romtermostat styrer rom — ikke rør","Tre behov — ikke én boks for alt"]}'::jsonb,
     '«Kan ikke termostaten i stua styre frostkabelen i kjelleren også? Da sparer vi en boks og en føler.»
 Kjeller · vannrør
-Uoppvarmet kjeller. Varmekabel på vannrør skal hindre frost. Kunden vil koble den til romtermostaten i stua for å spare en ekstra boks.
+Uoppvarmet kjeller. Varmekabel på vannrør skal hindre frost. Kunden vil koble den til romtermostaten i stua for å spare en ekstra boks — og peker på termostaten som «allerede styrer varme i huset».
 «Romtermostat styrer jo varme overalt — da holder det for rør også.»
-Nei. Frost på rør handler om rørtemp — stua kan være varm mens røra fryser i kjelleren. Egen frostføler på røret, koblet riktig. Romtermostat styrer rommet du er i — ikke frostbeskyttelse nede i kjelleren. Det er tre ulike behov — ikke én boks som styrer alt.
+Nei. Frost på rør handler om rørtemp — stua kan være varm mens røra fryser i kjelleren. Egen frostføler på røret, koblet riktig. Romtermostat styrer rommet du er i — ikke frostbeskyttelse nede i kjelleren. Det er to ulike behov, sier du til kunden.
 Hva svarer du?
 «Koble til gulvføler i gangen»
-Gulvvarme er tredje system igjen. Frostkabel = frosttermostat på røret — det skiller de ofte på prøven når kunden vil spare bokser.
+På prøven: frostkabel krever frostføler på røret — ikke romtermostat eller gulvføler i gangen.
 Frost på rør = egen frostføler
 Romtermostat styrer rom — ikke rør
 Tre behov — ikke én boks for alt',
-    'eeb05832c9874cc02207778ca2370962bdcf0fabde8251a08be5f608410661d5',
+    '8ba5da0fffcd502375d35a6d985e6aa6293aa0708eef82a92c39e45dddbe0537',
     2,
     4,
     TRUE,
@@ -214,19 +214,19 @@ Tre behov — ikke én boks for alt',
     'Gulvvarme i bad — hele systemet',
     'Kabel, termostat med gulvføler og såle — ikke bare kabel i gulv.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Vi skal ha gulvvarme under flis — hva trenger vi egentlig, og er termostat bare tilvalg?»","cases":[{"situation":"Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt.","montor_says":"Du trenger kabel etter produsent, termostat med gulvføler, og riktig såle og isolasjon under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring regner du når anlegget er planlagt — her handler det om hele systemet under flis, ikke bare én rull kabel.","tag":"Nytt bad","quiz_ref":"VV07","learner_prompt":"Hva sier du?","wrong_thought":"«Kabel i gulv og ferdig — termostat er bare tilvalg for komfort.»","exam_trap":{"title":"«Panelovn under servant — enklere enn gulv»","text":"Spørsmålet handler om gulvvarme under flis — ikke veggovn i våtrom. Prøven tester om du ser kabel, føler og såle som én pakke."}}],"takeaway":["Bad: kabel + termostat + gulvføler + såle","Termostat er standard — ikke valgfritt","Hele systemet under flis — ikke bare kabel"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Vi skal ha gulvvarme under flis — hva trenger vi egentlig, og er termostat bare tilvalg?»","cases":[{"situation":"Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt — «flis blir jo varm uansett når kabelen er der».","montor_says":"Kabel etter produsent, termostat med gulvføler, og riktig såle under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring tar vi når anlegget er planlagt — her handler det om hele pakken under flis, ikke bare én rull kabel.","tag":"Nytt bad","quiz_ref":"VV07","learner_prompt":"Hva sier du?","wrong_thought":"«Kabel i gulv og ferdig — termostat er bare tilvalg for komfort.»","exam_trap":{"title":"«Panelovn under servant — enklere enn gulv»","text":"På prøven: gulvvarme under flis = kabel, føler og såle — ikke veggovn i våtrom."}}],"takeaway":["Bad: kabel + termostat + gulvføler + såle","Termostat er standard — ikke valgfritt","Hele systemet under flis — ikke bare kabel"]}'::jsonb,
     '«Vi skal ha gulvvarme under flis — hva trenger vi egentlig, og er termostat bare tilvalg?»
 Nytt bad
-Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt.
+Nytt bad med flisgulv. Kunden tror det holder med varmekabel i gulvet og spør om termostat er valgfritt — «flis blir jo varm uansett når kabelen er der».
 «Kabel i gulv og ferdig — termostat er bare tilvalg for komfort.»
-Du trenger kabel etter produsent, termostat med gulvføler, og riktig såle og isolasjon under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring regner du når anlegget er planlagt — her handler det om hele systemet under flis, ikke bare én rull kabel.
+Kabel etter produsent, termostat med gulvføler, og riktig såle under — ellers overopphetes gulvet og du får klager. Termostat er standard, ikke tilvalg. Kurs og sikring tar vi når anlegget er planlagt — her handler det om hele pakken under flis, ikke bare én rull kabel.
 Hva sier du?
 «Panelovn under servant — enklere enn gulv»
-Spørsmålet handler om gulvvarme under flis — ikke veggovn i våtrom. Prøven tester om du ser kabel, føler og såle som én pakke.
+På prøven: gulvvarme under flis = kabel, føler og såle — ikke veggovn i våtrom.
 Bad: kabel + termostat + gulvføler + såle
 Termostat er standard — ikke valgfritt
 Hele systemet under flis — ikke bare kabel',
-    '4fe49cfdb58e4997e0c4093eaa938853b48fab6e2c5a65313aeac4be8759d1ac',
+    'caf7943c377c53652a89207f41c6c870b30c376e6d55facf1439f0c765baeadb',
     2,
     5,
     TRUE,
@@ -253,19 +253,19 @@ Hele systemet under flis — ikke bare kabel',
     'Dokumenter varmeanlegget',
     'Type, effekt og føler først — dimensjonering er egen jobb.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"I bilen sier lærlingen: «Tåler vel 10 A kurs? 2000 W pluss 500 W gulvvarme…» — skjemaet venter på oss før vi drar.","cases":[{"situation":"Dere har montert 2000 W panelovn i stue og 500 W gulvvarme i bad. Skjemaet skal fylles ut før dere drar — lærlingen vil regne sikring først.","montor_says":"Nei — skriv hva som er montert: systemtype, effekt, termostat og føler. Dimensjonering og Ib er egen del av pensum. Her skal du vise hva kunden faktisk har fått — ikke regne deg fram til sikring før du har dokumentert anlegget ordentlig. Skjemaet skal speile virkeligheten på hytta.","tag":"Hytta · etter jobb","quiz_ref":"VV08","learner_prompt":"Hva dokumenterer du først?","wrong_thought":"«Full Ib-beregning først — det er hovedjobben på skjemaet.»","exam_trap":{"title":"«COP på varmepumpe først»","text":"Modulgrense. Spørsmålet handler om dokumentasjon av det dere monterte — ikke regning eller COP på varmepumpe."}}],"takeaway":["Dokumenter type, effekt og føler","Dimensjonering er egen del av pensum","Skjema speiler det som er montert"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"I bilen sier lærlingen: «Tåler vel 10 A kurs? 2000 W pluss 500 W gulvvarme…» — skjemaet venter på oss før vi drar.","cases":[{"situation":"Dere har montert 2000 W panelovn i stue og 500 W gulvvarme i bad. Skjemaet skal fylles ut før dere drar — lærlingen vil regne sikring først. Eieren venter på kvittering og dokumentasjon.","montor_says":"Nei — skriv hva som er montert: systemtype, effekt, termostat og føler. Skjemaet skal speile det som står på hytta, ikke et regnestykke du ikke har landet ennå. Ib og dimensjonering gjør du når anlegget er dokumentert — eieren skal se hva han faktisk har fått.","tag":"Hytta · etter jobb","quiz_ref":"VV08","learner_prompt":"Hva dokumenterer du først?","wrong_thought":"«Full Ib-beregning først — det er hovedjobben på skjemaet.»","exam_trap":{"title":"«COP på varmepumpe først»","text":"På prøven: dokumenter type, effekt og føler — ikke COP eller Ib-regning på dette skjemaet."}}],"takeaway":["Dokumenter type, effekt og føler","Dimensjonering kommer etter dokumentasjon","Skjema speiler det som er montert"]}'::jsonb,
     'I bilen sier lærlingen: «Tåler vel 10 A kurs? 2000 W pluss 500 W gulvvarme…» — skjemaet venter på oss før vi drar.
 Hytta · etter jobb
-Dere har montert 2000 W panelovn i stue og 500 W gulvvarme i bad. Skjemaet skal fylles ut før dere drar — lærlingen vil regne sikring først.
+Dere har montert 2000 W panelovn i stue og 500 W gulvvarme i bad. Skjemaet skal fylles ut før dere drar — lærlingen vil regne sikring først. Eieren venter på kvittering og dokumentasjon.
 «Full Ib-beregning først — det er hovedjobben på skjemaet.»
-Nei — skriv hva som er montert: systemtype, effekt, termostat og føler. Dimensjonering og Ib er egen del av pensum. Her skal du vise hva kunden faktisk har fått — ikke regne deg fram til sikring før du har dokumentert anlegget ordentlig. Skjemaet skal speile virkeligheten på hytta.
+Nei — skriv hva som er montert: systemtype, effekt, termostat og føler. Skjemaet skal speile det som står på hytta, ikke et regnestykke du ikke har landet ennå. Ib og dimensjonering gjør du når anlegget er dokumentert — eieren skal se hva han faktisk har fått.
 Hva dokumenterer du først?
 «COP på varmepumpe først»
-Modulgrense. Spørsmålet handler om dokumentasjon av det dere monterte — ikke regning eller COP på varmepumpe.
+På prøven: dokumenter type, effekt og føler — ikke COP eller Ib-regning på dette skjemaet.
 Dokumenter type, effekt og føler
-Dimensjonering er egen del av pensum
+Dimensjonering kommer etter dokumentasjon
 Skjema speiler det som er montert',
-    '70b6436054528688cf4d3debb355eb162c936b0c610ba3f9694448d02cb0727f',
+    'b1106dcda1dfd7c37268d994536bd3b7cb08c3f28b9b3a9fd3f91b4c5ac9b03e',
     2,
     6,
     TRUE,
@@ -292,18 +292,18 @@ Skjema speiler det som er montert',
     'Avtrekk og fukt på bad',
     'Mekanisk avtrekk — fukt ut, tilluft inn.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Speilet dugger og det lufter mugg i hjørnet — vi har bare lite vindu, men det har alltid «gått fint».»","cases":[{"situation":"Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier har prøvd å «lufte» med dør til gangen.","montor_says":"Mekanisk avtrekk koblet riktig — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra feil steder. Du dimensjonerer ikke kanalnett — du får avtrekket til å virke og luftveien inn. Når det er på plass, kan du koble tidsstyring eller fuktføler hvis kunden vil det.","tag":"Bad · fukt","quiz_ref":"VV09","learner_prompt":"Hva er ditt mest relevante tiltak som elektriker?","wrong_thought":"«Regn luftmengde i m³/h — det er vår jobb.»","exam_trap":{"title":"«Tilluft er unødvendig med kraftig avtrekk»","text":"Avtrekk uten luftvei inn gir dårlig funn og trekker luft fra feil rom. Prøven vil ha begge deler — mekanisk avtrekk og tilluft."}}],"takeaway":["Avtrekk + tilluft — fukt ut","m³/h-kanaler → VVS"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Speilet dugger og det lufter mugg i hjørnet — vi har bare lite vindu, men det har alltid «gått fint».»","cases":[{"situation":"Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier har prøvd å «lufte» med dør til gangen. Naboen klager på lukt fra gangen.","montor_says":"Mekanisk avtrekk — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra gangen eller soverommet. Vi kobler og får det til å virke — kanalen er VVS sin del. Etterpå kan du legge tidsstyring eller fuktføler om kunden vil spare strøm og luft.","tag":"Bad · fukt","quiz_ref":"VV09","learner_prompt":"Hva er ditt mest relevante tiltak som elektriker?","wrong_thought":"«Regn luftmengde i m³/h — det er vår jobb.»","exam_trap":{"title":"«Tilluft er unødvendig med kraftig avtrekk»","text":"På prøven: avtrekk uten tilluft gir dårlig funn og trekker luft fra feil rom."}}],"takeaway":["Avtrekk + tilluft — fukt ut","m³/h-kanaler → VVS"]}'::jsonb,
     '«Speilet dugger og det lufter mugg i hjørnet — vi har bare lite vindu, men det har alltid «gått fint».»
 Bad · fukt
-Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier har prøvd å «lufte» med dør til gangen.
+Bad uten mekanisk avtrekk. Lite vindu som sjelden står åpent. Kondens på speil og mugg i hjørne — eier har prøvd å «lufte» med dør til gangen. Naboen klager på lukt fra gangen.
 «Regn luftmengde i m³/h — det er vår jobb.»
-Mekanisk avtrekk koblet riktig — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra feil steder. Du dimensjonerer ikke kanalnett — du får avtrekket til å virke og luftveien inn. Når det er på plass, kan du koble tidsstyring eller fuktføler hvis kunden vil det.
+Mekanisk avtrekk — fukt ut. Sørg for tilluft via ventil eller spalte, ellers suger du luft fra gangen eller soverommet. Vi kobler og får det til å virke — kanalen er VVS sin del. Etterpå kan du legge tidsstyring eller fuktføler om kunden vil spare strøm og luft.
 Hva er ditt mest relevante tiltak som elektriker?
 «Tilluft er unødvendig med kraftig avtrekk»
-Avtrekk uten luftvei inn gir dårlig funn og trekker luft fra feil rom. Prøven vil ha begge deler — mekanisk avtrekk og tilluft.
+På prøven: avtrekk uten tilluft gir dårlig funn og trekker luft fra feil rom.
 Avtrekk + tilluft — fukt ut
 m³/h-kanaler → VVS',
-    'b52de4313a2645778749ac81253f5347b30aafd2950d3193caefb848ca8f279e',
+    '720e0a09b00d8f7eeacc51bb17beebb9cbdc4f2234d63b4dfce7ff75b89f95ac',
     2,
     7,
     TRUE,
@@ -330,19 +330,19 @@ m³/h-kanaler → VVS',
     'Balansert ventilasjon',
     'Tilluft og avtrekk sammen — elektriker kobler aggregat.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«VVS har tegnet kanaler og luftmengder — hva er egentlig vår jobb med aggregatet og styringen? De forventer at vi kobler i dag.»","cases":[{"situation":"Boligaggregat med varmegjenvinning skal monteres i teknisk rom. VVS har planlagt kanaler og luftmengder — du skal koble strøm og styring.","montor_says":"Tilluft og avtrekk koordinert — det er balansert. Du kobler aggregat, sikring og styring etter tegning. Luftmengde og kanaldim er VVS — ikke det du regner på ELE3030. Spørsmålet tester om du vet hvem som eier hva, ikke om du kan fylle ut en kanaltabell. Aggregatet er ditt — kanalnettet er deres.","tag":"Ny bolig · aggregat","quiz_ref":"VV10","learner_prompt":"Hva beskriver balansert ventilasjon her?","wrong_thought":"«Kun avtrekksvifte på bad — resten ordner sprekker.»","exam_trap":{"title":"«Elektriker dimensjonerer kanal i m³/h»","text":"Modulgrense. Din rolle er kobling og systemforståelse — ikke VVS-tabeller. Spørsmålet skiller hvem som eier kanal og luftmengde."}}],"takeaway":["Balansert = tilluft + avtrekk","Luftmengde → VVS","Du kobler aggregat — ikke kanalnett"]}'::jsonb,
-    '«VVS har tegnet kanaler og luftmengder — hva er egentlig vår jobb med aggregatet og styringen? De forventer at vi kobler i dag.»
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«VVS har lagt kanalene — nå står aggregatet her og de venter på at vi kobler. Lærlingen spør: «Er ikke balansert bare avtrekk på bad?»»","cases":[{"situation":"Boligaggregat med varmegjenvinning i teknisk rom. Du ser både tillufts- og avtrekksrør inn til enheten. VVS har planlagt luftmengder — du skal koble strøm og styring.","montor_says":"Nei. Balansert betyr tilluft og avtrekk styrt sammen — begge deler inn i aggregatet. Du kobler enheten, sikring og styring etter tegning. Kanal og luftmengde har VVS regnet — det står på tegningen deres. Vi sørger for at aggregatet får strøm og at styringen virker. Kanalnettet er ferdig når vi kommer.","tag":"Ny bolig · aggregat","quiz_ref":"VV10","learner_prompt":"Hva er balansert ventilasjon her?","wrong_thought":"«Avtrekksvifte på bad — resten ordner sprekker i veggen.»","exam_trap":{"title":"«Elektriker dimensjonerer kanal i m³/h»","text":"På prøven: balansert = tilluft + avtrekk koordinert — du kobler aggregat. m³/h og kanal er VVS."}}],"takeaway":["Balansert = tilluft + avtrekk","Luftmengde og kanal → VVS","Du kobler aggregat — ikke kanalnett"]}'::jsonb,
+    '«VVS har lagt kanalene — nå står aggregatet her og de venter på at vi kobler. Lærlingen spør: «Er ikke balansert bare avtrekk på bad?»»
 Ny bolig · aggregat
-Boligaggregat med varmegjenvinning skal monteres i teknisk rom. VVS har planlagt kanaler og luftmengder — du skal koble strøm og styring.
-«Kun avtrekksvifte på bad — resten ordner sprekker.»
-Tilluft og avtrekk koordinert — det er balansert. Du kobler aggregat, sikring og styring etter tegning. Luftmengde og kanaldim er VVS — ikke det du regner på ELE3030. Spørsmålet tester om du vet hvem som eier hva, ikke om du kan fylle ut en kanaltabell. Aggregatet er ditt — kanalnettet er deres.
-Hva beskriver balansert ventilasjon her?
+Boligaggregat med varmegjenvinning i teknisk rom. Du ser både tillufts- og avtrekksrør inn til enheten. VVS har planlagt luftmengder — du skal koble strøm og styring.
+«Avtrekksvifte på bad — resten ordner sprekker i veggen.»
+Nei. Balansert betyr tilluft og avtrekk styrt sammen — begge deler inn i aggregatet. Du kobler enheten, sikring og styring etter tegning. Kanal og luftmengde har VVS regnet — det står på tegningen deres. Vi sørger for at aggregatet får strøm og at styringen virker. Kanalnettet er ferdig når vi kommer.
+Hva er balansert ventilasjon her?
 «Elektriker dimensjonerer kanal i m³/h»
-Modulgrense. Din rolle er kobling og systemforståelse — ikke VVS-tabeller. Spørsmålet skiller hvem som eier kanal og luftmengde.
+På prøven: balansert = tilluft + avtrekk koordinert — du kobler aggregat. m³/h og kanal er VVS.
 Balansert = tilluft + avtrekk
-Luftmengde → VVS
+Luftmengde og kanal → VVS
 Du kobler aggregat — ikke kanalnett',
-    '9776456ab859aa68f700554e8bf2ada6852861f5ab3a0304cd6425da125fd041',
+    '5b165f10366cf05dadbef61df6eaa7776351da66b59cb781789e96874b1664d1',
     2,
     8,
     TRUE,
@@ -369,19 +369,19 @@ Du kobler aggregat — ikke kanalnett',
     'Varmegjenvinner vs varmepumpe',
     'Gjenvinner flytter varme i lufta — varmepumpe er annet system.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Er varmegjenvinneren det samme som varmepumpa på taket — begge varmer jo huset, ikke sant? Kunden blander dem ofte.»","cases":[{"situation":"Kunden peker på aggregat i teknisk rom og varmepumpe på taket og lurer på om de gjør samme jobb og om begge «varmer huset».","montor_says":"Nei. Varmegjenvinner tar varme fra avtrekksluft og gir den til tilluft — i ventilasjonen. Varmepumpe er eget system med kuldekjøring og egen styring. Ikke forveksle dem på prøven — spørsmålet tester systemforståelse, ikke COP-regning. To maskiner, to oppgaver — si det tydelig til kunden.","tag":"Stue · spørsmål · system","quiz_ref":"VV11","learner_prompt":"Hva sier du?","wrong_thought":"«Begge har COP og varmer — samme type anlegg for oss.»","exam_trap":{"title":"«Gjenvinner slår av behov for oppvarming»","text":"Den reduserer tap — erstatter ikke all varme. COP-regning hører ikke hit. To ulike systemer med ulike oppgaver — ikke samme maskin."}}],"takeaway":["Gjenvinner = varme mellom luftstrømmer","Varmepumpe = eget system","To maskiner — to ulike oppgaver på prøven"]}'::jsonb,
-    '«Er varmegjenvinneren det samme som varmepumpa på taket — begge varmer jo huset, ikke sant? Kunden blander dem ofte.»
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Er varmegjenvinneren det samme som varmepumpa på taket — begge varmer jo huset, ikke sant?»","cases":[{"situation":"Kunden peker på aggregat i teknisk rom og varmepumpe på taket og lurer på om de gjør samme jobb — «begge varmer jo huset, kan vi spare strøm med den ene og skru av den andre?»","montor_says":"Nei. Varmegjenvinner tar varme fra avtrekksluft og varmer tilluften — det skjer i ventilasjonen. Varmepumpa er eget system med kuldekjøring og egen styring. To maskiner, to oppgaver. Forklar det til kunden før de tror begge «varmer huset» på samme måte og skrur av feil enhet.","tag":"Stue · spørsmål · system","quiz_ref":"VV11","learner_prompt":"Hva sier du?","wrong_thought":"«Begge har COP og varmer — samme type anlegg for oss.»","exam_trap":{"title":"«Gjenvinner slår av behov for oppvarming»","text":"På prøven: gjenvinner reduserer tap — erstatter ikke all varme. COP-regning hører til varmepumpe, ikke gjenvinner."}}],"takeaway":["Gjenvinner = varme mellom luftstrømmer","Varmepumpe = eget system","To maskiner — to ulike oppgaver"]}'::jsonb,
+    '«Er varmegjenvinneren det samme som varmepumpa på taket — begge varmer jo huset, ikke sant?»
 Stue · spørsmål · system
-Kunden peker på aggregat i teknisk rom og varmepumpe på taket og lurer på om de gjør samme jobb og om begge «varmer huset».
+Kunden peker på aggregat i teknisk rom og varmepumpe på taket og lurer på om de gjør samme jobb — «begge varmer jo huset, kan vi spare strøm med den ene og skru av den andre?»
 «Begge har COP og varmer — samme type anlegg for oss.»
-Nei. Varmegjenvinner tar varme fra avtrekksluft og gir den til tilluft — i ventilasjonen. Varmepumpe er eget system med kuldekjøring og egen styring. Ikke forveksle dem på prøven — spørsmålet tester systemforståelse, ikke COP-regning. To maskiner, to oppgaver — si det tydelig til kunden.
+Nei. Varmegjenvinner tar varme fra avtrekksluft og varmer tilluften — det skjer i ventilasjonen. Varmepumpa er eget system med kuldekjøring og egen styring. To maskiner, to oppgaver. Forklar det til kunden før de tror begge «varmer huset» på samme måte og skrur av feil enhet.
 Hva sier du?
 «Gjenvinner slår av behov for oppvarming»
-Den reduserer tap — erstatter ikke all varme. COP-regning hører ikke hit. To ulike systemer med ulike oppgaver — ikke samme maskin.
+På prøven: gjenvinner reduserer tap — erstatter ikke all varme. COP-regning hører til varmepumpe, ikke gjenvinner.
 Gjenvinner = varme mellom luftstrømmer
 Varmepumpe = eget system
-To maskiner — to ulike oppgaver på prøven',
-    'd78efa7663f6c5274e5c68e0c82f5850faca176de3db50c99451778b9bcb65b7',
+To maskiner — to ulike oppgaver',
+    '7d16d92b956a526afc81f2bd9a9a3cbc6514876a3a81e87376a1cdb2c7aeeb40',
     2,
     9,
     TRUE,
@@ -408,19 +408,19 @@ To maskiner — to ulike oppgaver på prøven',
     'Gulvføler mangler',
     'Romføler alene holder sjelden for gulvvarme.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Gulvet blir skikkelig varmt, men lufta føles grei — er noe galt med kabelen, eller er det styringen?»","cases":[{"situation":"Gulvvarme er koblet med kun romtermostat i vegg — ingen gulvføler. Eier klager over for varmt gulv under dusjen, men lufta føles grei.","montor_says":"Gulvføler eller begrensning mangler. Romføler måler lufta — den kan være fornøyd mens gulvet koker. Gulvvarme trenger regulering mot gulvtemp, ikke bare romtemp. Sjekk om produsent krever føler i gulvet før du roter med effekt — det er ofte der feilen ligger på bad.","tag":"Bad · gulvvarme · føler","quiz_ref":"VV12","learner_prompt":"Hva er sannsynlig årsak til for varmt gulv?","wrong_thought":"«Skru opp watt på kursen — da jevner det seg i gulvet.»","exam_trap":{"title":"«KNX-scene løser badet»","text":"Bus-styring er distraktor. Problemet er føler — det tester de ofte når gulvet er for varmt og lufta føles grei under dusjen."}}],"takeaway":["Gulvvarme → gulvføler","Romføler alene er ofte for lite","Sjekk produsentkrav før du endrer effekt på prøven"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Gulvet blir skikkelig varmt, men lufta føles grei — er noe galt med kabelen, eller er det styringen?»","cases":[{"situation":"Gulvvarme er koblet med kun romtermostat i vegg — ingen gulvføler. Eier klager over for varmt gulv under dusjen, men lufta føles grei. Barna klaget i går over at gulvet «brenner» under føttene.","montor_says":"Gulvføler eller begrensning mangler. Romføler måler lufta — den kan være fornøyd mens gulvet koker under dusjen. Gulvvarme trenger regulering mot gulvtemp. Sjekk produsentkrav før du roter med effekt — det er ofte der feilen ligger på bad, ikke i kabelen.","tag":"Bad · gulvvarme · føler","quiz_ref":"VV12","learner_prompt":"Hva er sannsynlig årsak til for varmt gulv?","wrong_thought":"«Skru opp watt på kursen — da jevner det seg i gulvet.»","exam_trap":{"title":"«KNX-scene løser badet»","text":"På prøven: manglende gulvføler når gulvet er for varmt og lufta føles grei — ikke bus-styring."}}],"takeaway":["Gulvvarme → gulvføler","Romføler alene er ofte for lite","Sjekk produsentkrav før du endrer effekt"]}'::jsonb,
     '«Gulvet blir skikkelig varmt, men lufta føles grei — er noe galt med kabelen, eller er det styringen?»
 Bad · gulvvarme · føler
-Gulvvarme er koblet med kun romtermostat i vegg — ingen gulvføler. Eier klager over for varmt gulv under dusjen, men lufta føles grei.
+Gulvvarme er koblet med kun romtermostat i vegg — ingen gulvføler. Eier klager over for varmt gulv under dusjen, men lufta føles grei. Barna klaget i går over at gulvet «brenner» under føttene.
 «Skru opp watt på kursen — da jevner det seg i gulvet.»
-Gulvføler eller begrensning mangler. Romføler måler lufta — den kan være fornøyd mens gulvet koker. Gulvvarme trenger regulering mot gulvtemp, ikke bare romtemp. Sjekk om produsent krever føler i gulvet før du roter med effekt — det er ofte der feilen ligger på bad.
+Gulvføler eller begrensning mangler. Romføler måler lufta — den kan være fornøyd mens gulvet koker under dusjen. Gulvvarme trenger regulering mot gulvtemp. Sjekk produsentkrav før du roter med effekt — det er ofte der feilen ligger på bad, ikke i kabelen.
 Hva er sannsynlig årsak til for varmt gulv?
 «KNX-scene løser badet»
-Bus-styring er distraktor. Problemet er føler — det tester de ofte når gulvet er for varmt og lufta føles grei under dusjen.
+På prøven: manglende gulvføler når gulvet er for varmt og lufta føles grei — ikke bus-styring.
 Gulvvarme → gulvføler
 Romføler alene er ofte for lite
-Sjekk produsentkrav før du endrer effekt på prøven',
-    '3c32e4baa8f49c97b75efea1bebe14cd43a1396896801aa5b8f18842fb482903',
+Sjekk produsentkrav før du endrer effekt',
+    '042512aebc21dbf3d0de6d94806f30858f9204826a1dff652a5eb98a3f9e9ea8',
     2,
     10,
     TRUE,
@@ -447,19 +447,19 @@ Sjekk produsentkrav før du endrer effekt på prøven',
     'Bortesenkning på hytta',
     'Programmerbar termostat — lavere temp når ingen er der.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Hytta står tom mye — jeg vil ikke fryse innbo, men strømregninga er brutal. Kan vi senke uten å skade noe?»","cases":[{"situation":"Hytta står tom store deler av uken. Full oppvarming hele tiden — eier frykter frostskader på innbo og rør.","montor_says":"Programmerbar termostat med bortesenkning — lavere når ingen er der, komfort når dere kommer. Sett et minimum som beskytter bygget, ikke null. Det er styring, ikke nytt merke på ovnen. KNX og fancy bus er overkill for dette spørsmålet — enkel klokke og setpunkt er nok på prøven.","tag":"Hytta · vinter · bortesenkning","quiz_ref":"VV13","learner_prompt":"Hva anbefaler du?","wrong_thought":"«Bytt ovnmerke — da bruker den mindre uansett temperatur.»","exam_trap":{"title":"«KNX for hele hytta først»","text":"Bus er modulgrense. Enkel tidsstyring er pensum — og nok her. Ikke la KNX bli standard svar når spørsmålet handler om tom hytte om vinteren."}}],"takeaway":["Tom hytte → senk setpunkt","Styring før nytt utstyr","Minimum som beskytter bygget på prøven"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Hytta står tom mye — jeg vil ikke fryse innbo, men strømregninga er brutal. Kan vi senke uten å skade noe?»","cases":[{"situation":"Hytta står tom store deler av uken. Full oppvarming hele tiden — eier frykter frostskader på innbo og rør. Han viser strømregningen fra forrige vinter og spør om det finnes en tryggere vei uten å rive noe.","montor_says":"Programmerbar termostat med bortesenkning. Lavere når hytta står tom, komfort når dere kommer. Sett et minimum som beskytter bygget og rørene — ikke null. Styringen gjør jobben, ikke nytt merke på ovnen. Det er det eieren spør om — ikke et nytt anlegg eller bus-styring.","tag":"Hytta · vinter · bortesenkning","quiz_ref":"VV13","learner_prompt":"Hva anbefaler du?","wrong_thought":"«Bytt ovnmerke — da bruker den mindre uansett temperatur.»","exam_trap":{"title":"«KNX for hele hytta først»","text":"På prøven: enkel klokke og setpunkt for tom hytte — ikke bus-styring."}}],"takeaway":["Tom hytte → senk setpunkt","Styring før nytt utstyr","Minimum som beskytter bygget"]}'::jsonb,
     '«Hytta står tom mye — jeg vil ikke fryse innbo, men strømregninga er brutal. Kan vi senke uten å skade noe?»
 Hytta · vinter · bortesenkning
-Hytta står tom store deler av uken. Full oppvarming hele tiden — eier frykter frostskader på innbo og rør.
+Hytta står tom store deler av uken. Full oppvarming hele tiden — eier frykter frostskader på innbo og rør. Han viser strømregningen fra forrige vinter og spør om det finnes en tryggere vei uten å rive noe.
 «Bytt ovnmerke — da bruker den mindre uansett temperatur.»
-Programmerbar termostat med bortesenkning — lavere når ingen er der, komfort når dere kommer. Sett et minimum som beskytter bygget, ikke null. Det er styring, ikke nytt merke på ovnen. KNX og fancy bus er overkill for dette spørsmålet — enkel klokke og setpunkt er nok på prøven.
+Programmerbar termostat med bortesenkning. Lavere når hytta står tom, komfort når dere kommer. Sett et minimum som beskytter bygget og rørene — ikke null. Styringen gjør jobben, ikke nytt merke på ovnen. Det er det eieren spør om — ikke et nytt anlegg eller bus-styring.
 Hva anbefaler du?
 «KNX for hele hytta først»
-Bus er modulgrense. Enkel tidsstyring er pensum — og nok her. Ikke la KNX bli standard svar når spørsmålet handler om tom hytte om vinteren.
+På prøven: enkel klokke og setpunkt for tom hytte — ikke bus-styring.
 Tom hytte → senk setpunkt
 Styring før nytt utstyr
-Minimum som beskytter bygget på prøven',
-    'ed216e3966aa8eaa0dc7686a0b2c6e150addf34046332c024e4a0b32e6b81295',
+Minimum som beskytter bygget',
+    '34903a962807df0ecda4053b3112fdae93d860c2ea07ffaac1886abdb5917301',
     2,
     11,
     TRUE,
@@ -486,19 +486,19 @@ Minimum som beskytter bygget på prøven',
     'Nattesenking på termostat',
     'Lavere setpunkt om natten — spar uten å fryse om morgenen.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Vi holder 22 grader hele døgnet — jeg svetter om natten og vil spare uten å fryse om morgenen.»","cases":[{"situation":"Gammel termostat uten klokke. 22 °C døgnet rundt. Eier vil spare uten morgenfrost og uten å bytte hele varmeanlegget.","montor_says":"Bytt til programmerbar termostat med nattesenking. Lavere setpunkt når dere sover — komfort tilbake før dere står opp. Watt på ovnen endres ikke — styringen gjør jobben. Det er akkurat dette type spørsmål tester: fornuftig regulering, ikke ny fysikk eller lavere effekt på ovnen selv.","tag":"Stue · gammel termostat · natt","quiz_ref":"VV14","learner_prompt":"Hva foreslår du?","wrong_thought":"«Lavere watt på ovn — da brukes mindre strøm automatisk om natten.»","exam_trap":{"title":"«Regn kWh for uka først»","text":"Regning er modulgrense. Spørsmålet handler om styring — ikke kWh for uka. Nattesenking med programmerbar termostat er svaret de vil ha."}}],"takeaway":["Nattesenking sparer uten ny ovn","Programmerbar termostat — ikke lavere watt","Styringen gjør jobben — ikke ny fysikk på prøven"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Vi holder 22 grader hele døgnet — jeg svetter om natten og vil spare uten å fryse om morgenen.»","cases":[{"situation":"Gammel termostat uten klokke. 22 °C døgnet rundt. Eier vil spare uten morgenfrost og uten å bytte hele varmeanlegget — «vi fryser ikke om morgenen, men strømmen er helt vill».","montor_says":"Bytt til programmerbar termostat med nattesenking. Lavere når dere sover — komfort tilbake før dere står opp. Watt på ovnen endres ikke; det er setpunktet som senkes om natten. Det er det han vil ha — spare uten å fryse om morgenen, sier du.","tag":"Stue · gammel termostat · natt","quiz_ref":"VV14","learner_prompt":"Hva foreslår du?","wrong_thought":"«Lavere watt på ovn — da brukes mindre strøm automatisk om natten.»","exam_trap":{"title":"«Regn kWh for uka først»","text":"På prøven: nattesenking med programmerbar termostat — ikke kWh-regning eller lavere watt på ovnen."}}],"takeaway":["Nattesenking sparer uten ny ovn","Programmerbar termostat — ikke lavere watt","Setpunkt senkes — ovnen er den samme"]}'::jsonb,
     '«Vi holder 22 grader hele døgnet — jeg svetter om natten og vil spare uten å fryse om morgenen.»
 Stue · gammel termostat · natt
-Gammel termostat uten klokke. 22 °C døgnet rundt. Eier vil spare uten morgenfrost og uten å bytte hele varmeanlegget.
+Gammel termostat uten klokke. 22 °C døgnet rundt. Eier vil spare uten morgenfrost og uten å bytte hele varmeanlegget — «vi fryser ikke om morgenen, men strømmen er helt vill».
 «Lavere watt på ovn — da brukes mindre strøm automatisk om natten.»
-Bytt til programmerbar termostat med nattesenking. Lavere setpunkt når dere sover — komfort tilbake før dere står opp. Watt på ovnen endres ikke — styringen gjør jobben. Det er akkurat dette type spørsmål tester: fornuftig regulering, ikke ny fysikk eller lavere effekt på ovnen selv.
+Bytt til programmerbar termostat med nattesenking. Lavere når dere sover — komfort tilbake før dere står opp. Watt på ovnen endres ikke; det er setpunktet som senkes om natten. Det er det han vil ha — spare uten å fryse om morgenen, sier du.
 Hva foreslår du?
 «Regn kWh for uka først»
-Regning er modulgrense. Spørsmålet handler om styring — ikke kWh for uka. Nattesenking med programmerbar termostat er svaret de vil ha.
+På prøven: nattesenking med programmerbar termostat — ikke kWh-regning eller lavere watt på ovnen.
 Nattesenking sparer uten ny ovn
 Programmerbar termostat — ikke lavere watt
-Styringen gjør jobben — ikke ny fysikk på prøven',
-    '1fc83a23b1291860e1b074a4c363926ddee7e19dde2030a4f6499f2fb636eb26',
+Setpunkt senkes — ovnen er den samme',
+    'c909a7da5ab2cd9b9bf808e24c3d5f1f919f609520c2f269011c5c314f46df45',
     2,
     12,
     TRUE,
@@ -523,21 +523,21 @@ Styringen gjør jobben — ikke ny fysikk på prøven',
     mod_id,
     'knx-modulgrense',
     'KNX og enkel termostat',
-    'Enkel termostat er pensum — KNX er modulgrense.',
+    'Enkel termostat i hytta — bus er egen jobb.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«En kollega sier KNX-termostat er standard i hytte nå — enkel bryter er utdatert og «ikke pensum».»","cases":[{"situation":"Lærlingen har hørt at bus-styring er «påkrevd» i ny bolig. Dere står ved enkel panelovn med bimetall-termostat i hytte uten smart hus.","montor_says":"Nei. Enkel termostat og viftebryter er normalt pensum på prøven. KNX og DALI er modulgrense — ikke standard krav for panelovn i hytte. Du skal kunne styre varme fornuftig, ikke designe hele busnettet i hvert spørsmål. Bimetall og enkel bryter er fortsatt relevant i pensum.","tag":"Prat · lærling · modulgrense","quiz_ref":"VV15","learner_prompt":"Hva sier du til lærlingen om pensum?","wrong_thought":"«Ja — vi må alltid programmere bus for ovn, det er standard nå.»","exam_trap":{"title":"«TEK17 krever KNX i bolig»","text":"TEK-krav distraktor. Enkel styring er riktig svar når spørsmålet tester modulgrense — ikke hva som er trendy i ny bolig eller hytte."}}],"takeaway":["Enkel termostat = normalt pensum","KNX/DALI → modulgrense","Bimetall og enkel bryter er fortsatt relevant på prøven"]}'::jsonb,
-    '«En kollega sier KNX-termostat er standard i hytte nå — enkel bryter er utdatert og «ikke pensum».»
-Prat · lærling · modulgrense
-Lærlingen har hørt at bus-styring er «påkrevd» i ny bolig. Dere står ved enkel panelovn med bimetall-termostat i hytte uten smart hus.
-«Ja — vi må alltid programmere bus for ovn, det er standard nå.»
-Nei. Enkel termostat og viftebryter er normalt pensum på prøven. KNX og DALI er modulgrense — ikke standard krav for panelovn i hytte. Du skal kunne styre varme fornuftig, ikke designe hele busnettet i hvert spørsmål. Bimetall og enkel bryter er fortsatt relevant i pensum.
-Hva sier du til lærlingen om pensum?
-«TEK17 krever KNX i bolig»
-TEK-krav distraktor. Enkel styring er riktig svar når spørsmålet tester modulgrense — ikke hva som er trendy i ny bolig eller hytte.
-Enkel termostat = normalt pensum
-KNX/DALI → modulgrense
-Bimetall og enkel bryter er fortsatt relevant på prøven',
-    '448d9261ecc8de1f07771d7f319c06062ceb9042104b36894dd36cdc9b40321c',
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"Eieren peker på termostaten: «Lærlingen sa vi burde bytte til KNX — er ikke det standard i hytter nå?»","cases":[{"situation":"Dere skal sjekke panelovn i hytte uten smart hus. Bimetall-termostat på vegg fungerer. Lærlingen har foreslått KNX til eieren — nå spør eieren om det er riktig.","montor_says":"Nei. Her holder enkel termostat — den styrer ovnen greit. KNX er eget prosjekt, ikke noe vi kaster på fordi noen leste det på nett. Viftebryter og bimetall løser dette rommet. Foreslår du bus uten behov, selger du mer enn han trenger.","tag":"Hytta · panelovn","quiz_ref":"VV15","learner_prompt":"Hva sier du til eieren?","wrong_thought":"«Ja — bus er fremtidssikret, vi bør ta det nå.»","exam_trap":{"title":"«KNX-termostat er standard i norsk hytte»","text":"På prøven: enkel termostat og viftebryter er normal løsning — KNX og DALI er bus-fag, ikke krav for panelovn i hytte."}}],"takeaway":["Panelovn i hytte → enkel termostat","KNX er eget prosjekt — ikke standard her","Ikke selg bus uten behov"]}'::jsonb,
+    'Eieren peker på termostaten: «Lærlingen sa vi burde bytte til KNX — er ikke det standard i hytter nå?»
+Hytta · panelovn
+Dere skal sjekke panelovn i hytte uten smart hus. Bimetall-termostat på vegg fungerer. Lærlingen har foreslått KNX til eieren — nå spør eieren om det er riktig.
+«Ja — bus er fremtidssikret, vi bør ta det nå.»
+Nei. Her holder enkel termostat — den styrer ovnen greit. KNX er eget prosjekt, ikke noe vi kaster på fordi noen leste det på nett. Viftebryter og bimetall løser dette rommet. Foreslår du bus uten behov, selger du mer enn han trenger.
+Hva sier du til eieren?
+«KNX-termostat er standard i norsk hytte»
+På prøven: enkel termostat og viftebryter er normal løsning — KNX og DALI er bus-fag, ikke krav for panelovn i hytte.
+Panelovn i hytte → enkel termostat
+KNX er eget prosjekt — ikke standard her
+Ikke selg bus uten behov',
+    '6f33fdd88a92c704c66ba521c71369a335210147c681daac607c168ba4268d5d',
     2,
     13,
     TRUE,
@@ -564,19 +564,19 @@ Bimetall og enkel bryter er fortsatt relevant på prøven',
     'Gulvvarme og setpunkt',
     'Romtemp over setpunkt — ingen call for varme.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Gulvvarmen virker ikke — badet er kaldt! Termostaten står på 20, men det føles kaldt under føttene.»","cases":[{"situation":"Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — men han sier badet «føles kaldt».","montor_says":"Termostaten har nådd setpunkt — normal regulering. Sjekk tidsprogram og føler før du bestiller ny kabel. Feilsøk systematisk: er gulvføler riktig plassert, er det nattesenking, er det fukt som påvirker føleren? Ikke dyrt utskiftning med én gang — dette er ofte styring, ikke kabelbrudd under flis.","tag":"Bad · klage · setpunkt","quiz_ref":"VV16","learner_prompt":"Hva er første vurdering?","wrong_thought":"«Kabelbrudd — bestill nytt gulv og riv flis med en gang.»","exam_trap":{"title":"«Regn Ib — sikring for liten»","text":"Dimensjonering er distraktor. Symptom: temp over setpunkt → ingen behov for varme. Sjekk program og føler før du mistenker kabelbrudd under flis."}}],"takeaway":["Over setpunkt → ingen call","Sjekk føler og program før kabel","Ofte styring — ikke kabelbrudd på prøven"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Gulvvarmen virker ikke — badet er kaldt! Termostaten står på 20, men det føles kaldt under føttene.»","cases":[{"situation":"Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — men han sier badet «føles kaldt» og vil ha ny kabel «med en gang».","montor_says":"Termostaten har nådd setpunkt — da er det normalt at gulvet ikke kaller. Sjekk tidsprogram og følerplassering før du bestiller ny kabel. Er føleren i feil sone, eller er det nattesenking? Ofte er det styring, ikke brudd under flis — si det til eieren før du bestiller riving.","tag":"Bad · klage · setpunkt","quiz_ref":"VV16","learner_prompt":"Hva er første vurdering?","wrong_thought":"«Kabelbrudd — bestill nytt gulv og riv flis med en gang.»","exam_trap":{"title":"«Regn Ib — sikring for liten»","text":"På prøven: romtemp over setpunkt → ingen call. Sjekk program og føler før kabelbrudd."}}],"takeaway":["Over setpunkt → ingen call","Sjekk føler og program før kabel","Ofte styring — ikke kabelbrudd"]}'::jsonb,
     '«Gulvvarmen virker ikke — badet er kaldt! Termostaten står på 20, men det føles kaldt under føttene.»
 Bad · klage · setpunkt
-Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — men han sier badet «føles kaldt».
+Eier ringer. Termostat viser setpunkt 20 °C, romtemp 22 °C. Ingen call for varme — men han sier badet «føles kaldt» og vil ha ny kabel «med en gang».
 «Kabelbrudd — bestill nytt gulv og riv flis med en gang.»
-Termostaten har nådd setpunkt — normal regulering. Sjekk tidsprogram og føler før du bestiller ny kabel. Feilsøk systematisk: er gulvføler riktig plassert, er det nattesenking, er det fukt som påvirker føleren? Ikke dyrt utskiftning med én gang — dette er ofte styring, ikke kabelbrudd under flis.
+Termostaten har nådd setpunkt — da er det normalt at gulvet ikke kaller. Sjekk tidsprogram og følerplassering før du bestiller ny kabel. Er føleren i feil sone, eller er det nattesenking? Ofte er det styring, ikke brudd under flis — si det til eieren før du bestiller riving.
 Hva er første vurdering?
 «Regn Ib — sikring for liten»
-Dimensjonering er distraktor. Symptom: temp over setpunkt → ingen behov for varme. Sjekk program og føler før du mistenker kabelbrudd under flis.
+På prøven: romtemp over setpunkt → ingen call. Sjekk program og føler før kabelbrudd.
 Over setpunkt → ingen call
 Sjekk føler og program før kabel
-Ofte styring — ikke kabelbrudd på prøven',
-    '25e5cbc5863bf4d8429409aa6b0cc22b6083931f39b4f0dc307ceb6f6437b4f4',
+Ofte styring — ikke kabelbrudd',
+    '921958858eab46d2e6c69b1c1f1ffe2677fd37043f0cc7515f35bc70faaee50c',
     2,
     14,
     TRUE,
@@ -603,19 +603,19 @@ Ofte styring — ikke kabelbrudd på prøven',
     'Jordfeil på gulvvarme',
     'RCD tripper — dokumenter og mistenk isolasjon.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Jordfeilen går når gulvvarmen slås på — forrige montør sa bytt til 30 mA, men jeg vil ha varme i kveld.»","cases":[{"situation":"Jordfeilbryter løser ut når gulvvarmen aktiveres. Forrige montør foreslo svakere RCD «så det slipper å trippe». Eier vil ha varme i kveld.","montor_says":"Stopp. Dokumenter symptomet og mistenk isolasjonsfeil i kabel eller fukt. Mål isolasjon etter prosedyre — ikke «løs» det med svakere vern alene. Tripper den bare når gulvvarmen går, peker fingeren mot anlegget — ikke tilfeldig nettfeil. Skriv det ned før du bytter noe.","tag":"Bad · jordfeil","quiz_ref":"VV17","learner_prompt":"Hva gjør du?","wrong_thought":"«Bytt til 300 mA — da slutter den å trippe.»","exam_trap":{"title":"«Dimensjon avtrekkskanal først»","text":"VVS-distraktor. Symptom + dokumentasjon + isolasjon — det er riktig rekkefølge her. Ikke bytt vern for å «slutte å trippe» uten å finne årsaken."}}],"takeaway":["Tripper ved gulvvarme → mistenk isolasjon","Dokumenter før utbedring — ikke svakere RCD alene","Skriv ned symptomet før du bytter vern"]}'::jsonb,
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Jordfeilen går når gulvvarmen slås på — forrige montør sa bytt til 30 mA, men jeg vil ha varme i kveld.»","cases":[{"situation":"Jordfeilbryter løser ut når gulvvarmen aktiveres. Forrige montør foreslo svakere RCD «så det slipper å trippe». Eier vil ha varme i kveld og peker på termostaten som står på fullt.","montor_says":"Stopp. Dokumenter symptomet og mistenk isolasjonsfeil i kabel eller fukt. Mål isolasjon etter prosedyre — ikke «løs» det med svakere vern alene. Tripper den bare når gulvvarmen går, peker fingeren mot anlegget. Skriv det ned før du bytter noe — og si det til eieren.","tag":"Bad · jordfeil","quiz_ref":"VV17","learner_prompt":"Hva gjør du?","wrong_thought":"«Bytt til 300 mA — da slutter den å trippe.»","exam_trap":{"title":"«Dimensjon avtrekkskanal først»","text":"På prøven: symptom, dokumentasjon og isolasjon — ikke VVS-kanal eller svakere RCD uten å finne årsaken."}}],"takeaway":["Tripper ved gulvvarme → mistenk isolasjon","Dokumenter før utbedring — ikke svakere RCD alene","Skriv ned symptomet før du bytter vern"]}'::jsonb,
     '«Jordfeilen går når gulvvarmen slås på — forrige montør sa bytt til 30 mA, men jeg vil ha varme i kveld.»
 Bad · jordfeil
-Jordfeilbryter løser ut når gulvvarmen aktiveres. Forrige montør foreslo svakere RCD «så det slipper å trippe». Eier vil ha varme i kveld.
+Jordfeilbryter løser ut når gulvvarmen aktiveres. Forrige montør foreslo svakere RCD «så det slipper å trippe». Eier vil ha varme i kveld og peker på termostaten som står på fullt.
 «Bytt til 300 mA — da slutter den å trippe.»
-Stopp. Dokumenter symptomet og mistenk isolasjonsfeil i kabel eller fukt. Mål isolasjon etter prosedyre — ikke «løs» det med svakere vern alene. Tripper den bare når gulvvarmen går, peker fingeren mot anlegget — ikke tilfeldig nettfeil. Skriv det ned før du bytter noe.
+Stopp. Dokumenter symptomet og mistenk isolasjonsfeil i kabel eller fukt. Mål isolasjon etter prosedyre — ikke «løs» det med svakere vern alene. Tripper den bare når gulvvarmen går, peker fingeren mot anlegget. Skriv det ned før du bytter noe — og si det til eieren.
 Hva gjør du?
 «Dimensjon avtrekkskanal først»
-VVS-distraktor. Symptom + dokumentasjon + isolasjon — det er riktig rekkefølge her. Ikke bytt vern for å «slutte å trippe» uten å finne årsaken.
+På prøven: symptom, dokumentasjon og isolasjon — ikke VVS-kanal eller svakere RCD uten å finne årsaken.
 Tripper ved gulvvarme → mistenk isolasjon
 Dokumenter før utbedring — ikke svakere RCD alene
 Skriv ned symptomet før du bytter vern',
-    'e43a3899b456a8f6ffba9ba70e5aa85533b3b9fba85e4b5b7ae76eeb14433ee2',
+    'a4743ba9df2ddff9089f20cbe80397b21be757a89354b971977ff7989a672c51',
     2,
     15,
     TRUE,
@@ -642,19 +642,19 @@ Skriv ned symptomet før du bytter vern',
     'Feilsøk avtrekksvifte',
     'Spenning og bryter før ny vifte.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Viften på badet er død — vi trenger vel ikke luftskifte uansett, vi dusjer sjelden om vinteren uansett.»","cases":[{"situation":"Avtrekksvifte på badet er helt stille. Eier vil utsette reparasjon — vasker sjelden og mener de «trenger vel ikke luftskifte uansett» om vinteren.","montor_says":"Sjekk sikring, bryter og spenning til motor — systematisk før du bytter vifte. Er det tidsstyring eller fuktføler som stopper den? m³/h og COP hører ikke hit. Her er det klassisk feilsøk: strøm og styring før nytt utstyr, ikke luftmåling med anemometer.","tag":"Bad · vifte · feilsøk nå","quiz_ref":"VV18","learner_prompt":"Første steg elektrisk før du bestiller ny vifte til kunden?","wrong_thought":"«Mål luftmengde med anemometer før vi sjekker strøm til motoren.»","exam_trap":{"title":"«Reset KNX-gateway»","text":"Bus er distraktor. Symptom → spenning → styring — klassisk feilsøk. Mål strøm til motor før du bestiller ny vifte til kunden."}}],"takeaway":["Stille vifte → sjekk spenning først","m³/h → VVS","Strøm og styring før ny vifte — pensum"]}'::jsonb,
-    '«Viften på badet er død — vi trenger vel ikke luftskifte uansett, vi dusjer sjelden om vinteren uansett.»
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Viften på badet er død — vi trenger vel ikke luftskifte uansett, vi dusjer sjelden om vinteren.»","cases":[{"situation":"Avtrekksvifte på badet er helt stille. Eier vil utsette reparasjon — vasker sjelden og mener de «trenger vel ikke luftskifte uansett» om vinteren. Fukt i hjørnet begynner å komme tilbake etter dusj.","montor_says":"Sjekk sikring, bryter og spenning til motor — systematisk. Er det tidsstyring eller fuktføler som stopper den? Strøm og styring før du bestiller ny vifte. Fukt kommer tilbake om viften bare står død — si det til eieren mens du måler spenning.","tag":"Bad · vifte · feilsøk nå","quiz_ref":"VV18","learner_prompt":"Første steg elektrisk før du bestiller ny vifte?","wrong_thought":"«Mål luftmengde med anemometer før vi sjekker strøm til motoren.»","exam_trap":{"title":"«Reset KNX-gateway»","text":"På prøven: symptom → spenning → styring — mål strøm til motor før ny vifte, ikke bus eller luftmåling."}}],"takeaway":["Stille vifte → sjekk spenning først","m³/h → VVS","Strøm og styring før ny vifte"]}'::jsonb,
+    '«Viften på badet er død — vi trenger vel ikke luftskifte uansett, vi dusjer sjelden om vinteren.»
 Bad · vifte · feilsøk nå
-Avtrekksvifte på badet er helt stille. Eier vil utsette reparasjon — vasker sjelden og mener de «trenger vel ikke luftskifte uansett» om vinteren.
+Avtrekksvifte på badet er helt stille. Eier vil utsette reparasjon — vasker sjelden og mener de «trenger vel ikke luftskifte uansett» om vinteren. Fukt i hjørnet begynner å komme tilbake etter dusj.
 «Mål luftmengde med anemometer før vi sjekker strøm til motoren.»
-Sjekk sikring, bryter og spenning til motor — systematisk før du bytter vifte. Er det tidsstyring eller fuktføler som stopper den? m³/h og COP hører ikke hit. Her er det klassisk feilsøk: strøm og styring før nytt utstyr, ikke luftmåling med anemometer.
-Første steg elektrisk før du bestiller ny vifte til kunden?
+Sjekk sikring, bryter og spenning til motor — systematisk. Er det tidsstyring eller fuktføler som stopper den? Strøm og styring før du bestiller ny vifte. Fukt kommer tilbake om viften bare står død — si det til eieren mens du måler spenning.
+Første steg elektrisk før du bestiller ny vifte?
 «Reset KNX-gateway»
-Bus er distraktor. Symptom → spenning → styring — klassisk feilsøk. Mål strøm til motor før du bestiller ny vifte til kunden.
+På prøven: symptom → spenning → styring — mål strøm til motor før ny vifte, ikke bus eller luftmåling.
 Stille vifte → sjekk spenning først
 m³/h → VVS
-Strøm og styring før ny vifte — pensum',
-    '113b3b3465518861f365648698ce871399470dcd1c5840c1dfb3aa941ac19f4e',
+Strøm og styring før ny vifte',
+    'aaad051da46c00e074cb1f89c3e147a8e0946b3c057182942bebf5d139ac05f0',
     2,
     16,
     TRUE,
@@ -679,21 +679,21 @@ Strøm og styring før ny vifte — pensum',
     mod_id,
     'feil-pastand-luftmengde',
     'Feil påstand om luftmengde',
-    'Elektriker dimensjonerer ikke m³/h for aggregat.',
+    'VVS eier m³/h — elektriker kobler aggregat.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«På prøven: hvilken påstand er feil? — du må vite hvem som gjør hva, ikke bare hva som høres faglig ut.»","cases":[{"situation":"Montøren spør deg: «Hvilken påstand om ventilasjon er feil? Elektriker dimensjonerer alltid luftmengde i m³/h for boligaggregat.» Du skal svare før du går videre på befaringen.","montor_says":"Den er feil. Luftmengde og kanal dimensjoneres av VVS — ikke elektriker på pensum. Du kjenner balansert ventilasjon og kobler aggregat — du eier ikke m³/h-tabellen. På prøven er det slike påstander som skiller modulgrense fra faglig stolthet. Si det høyt — det er riktig svar.","tag":"Eksamen · påstand","quiz_ref":"VV19","learner_prompt":"Er den feil?","wrong_thought":"«Ja, det er jo ventilasjon — vi må regne luft.»","exam_trap":{"title":"«Gulvvarme krever aldri gulvføler»","text":"Feil påstand-type: C er feil, ikke B. Les hvem som eier oppgaven — elektriker kobler aggregat, VVS eier m³/h."}}],"takeaway":["m³/h for aggregat → VVS","Elektriker kobler — dimensjonerer ikke kanal","Feil påstand = les hvem som eier oppgaven"]}'::jsonb,
-    '«På prøven: hvilken påstand er feil? — du må vite hvem som gjør hva, ikke bare hva som høres faglig ut.»
-Eksamen · påstand
-Montøren spør deg: «Hvilken påstand om ventilasjon er feil? Elektriker dimensjonerer alltid luftmengde i m³/h for boligaggregat.» Du skal svare før du går videre på befaringen.
-«Ja, det er jo ventilasjon — vi må regne luft.»
-Den er feil. Luftmengde og kanal dimensjoneres av VVS — ikke elektriker på pensum. Du kjenner balansert ventilasjon og kobler aggregat — du eier ikke m³/h-tabellen. På prøven er det slike påstander som skiller modulgrense fra faglig stolthet. Si det høyt — det er riktig svar.
-Er den feil?
-«Gulvvarme krever aldri gulvføler»
-Feil påstand-type: C er feil, ikke B. Les hvem som eier oppgaven — elektriker kobler aggregat, VVS eier m³/h.
-m³/h for aggregat → VVS
-Elektriker kobler — dimensjonerer ikke kanal
-Feil påstand = les hvem som eier oppgaven',
-    '67d65af34044e0f0f1571d72def0abbe2251b12f2418f79ed571b1ec65ac51c4',
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Byggeieren viser tegningen: «Elektrikeren regner vel luftmengden i m³/h før dere kobler aggregatet?» Lærlingen nikker usikkert.»","cases":[{"situation":"Boligaggregat står klart i teknisk rom. VVS har merket kanaler og luftmengder på tegningen. Byggeieren tror du skal «regne ut lufta» før strøm og styring kobles.","montor_says":"Nei — det er feil. VVS dimensjonerer luftmengde og kanal. Det står på tegningen deres. Vi kobler aggregat, sikring og styring etter det — og sjekker at tilluft og avtrekk henger sammen som det skal. Begynner du å fylle ut m³/h-tabell nå, tar du VVS-jobb. Si det tydelig til byggeieren — han skal vite hvem som gjør hva.","tag":"Ny bolig · aggregat","quiz_ref":"VV19","learner_prompt":"Hva sier du til byggeieren?","wrong_thought":"«Vi tar ventilasjon — da må vi regne m³/h.»","exam_trap":{"title":"«Elektriker dimensjonerer alltid luftmengde i m³/h»","text":"På prøven: «elektriker dimensjonerer alltid m³/h» er feil. VVS eier tabellen — du kobler aggregatet."}}],"takeaway":["m³/h og kanal → VVS","Elektriker kobler aggregat og styring","Ikke regn luftmengde — det er ikke vår jobb"]}'::jsonb,
+    '«Byggeieren viser tegningen: «Elektrikeren regner vel luftmengden i m³/h før dere kobler aggregatet?» Lærlingen nikker usikkert.»
+Ny bolig · aggregat
+Boligaggregat står klart i teknisk rom. VVS har merket kanaler og luftmengder på tegningen. Byggeieren tror du skal «regne ut lufta» før strøm og styring kobles.
+«Vi tar ventilasjon — da må vi regne m³/h.»
+Nei — det er feil. VVS dimensjonerer luftmengde og kanal. Det står på tegningen deres. Vi kobler aggregat, sikring og styring etter det — og sjekker at tilluft og avtrekk henger sammen som det skal. Begynner du å fylle ut m³/h-tabell nå, tar du VVS-jobb. Si det tydelig til byggeieren — han skal vite hvem som gjør hva.
+Hva sier du til byggeieren?
+«Elektriker dimensjonerer alltid luftmengde i m³/h»
+På prøven: «elektriker dimensjonerer alltid m³/h» er feil. VVS eier tabellen — du kobler aggregatet.
+m³/h og kanal → VVS
+Elektriker kobler aggregat og styring
+Ikke regn luftmengde — det er ikke vår jobb',
+    'a60a1e0eada12555f795616a16b77596d0fe04cbdba0d6d3503e4d2d64db4729',
     2,
     17,
     TRUE,
@@ -720,19 +720,19 @@ Feil påstand = les hvem som eier oppgaven',
     'Styring bad — varme og avtrekk',
     'Tidsprogram og vifte ved behov — ikke max drift døgnet rundt.',
     NULL,
-    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Nytt bad med gulvvarme og avtrekk — eier vil ha lavt forbruk og godt inneklima uten fancy bus.»","cases":[{"situation":"800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft — og uten at du skal regne kWh for hele året.","montor_says":"Fornuftig styring er poenget her — tidsprogram på gulvvarme og avtrekksvifte ved behov eller fukt, ikke full drift døgnet rundt. Senk når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. KNX, kanaldim og COP er distraktorer på prøven — enkel klokke og fuktføler er nok.","tag":"Nytt bad · styring","quiz_ref":"VV20","learner_prompt":"Beste tiltak uten regning?","wrong_thought":"«KNX-programmering er påkrevd for bad med gulvvarme og avtrekk.»","exam_trap":{"title":"«Regn kanal 160 mm først»","text":"Integrert scenario — velg styring, ikke VVS eller bus. Tidsprogram og fuktstyring er riktig nivå for bad med gulvvarme og avtrekk sammen."}}],"takeaway":["Tidsprogram gulv + vifte ved behov","Ikke max drift 24/7","Enkel klokke og fuktføler er nok"]}'::jsonb,
-    '«Nytt bad med gulvvarme og avtrekk — eier vil ha lavt forbruk og godt inneklima uten fancy bus.»
+    '{"schema_version":"3.0","locale":"nb-NO","format":"befaring","hook":"«Nytt bad med gulvvarme og avtrekk — jeg vil ha lavt forbruk og godt inneklima, men ikke noe fancy.»","cases":[{"situation":"800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft — og uten at du skal regne kWh for hele året. «Bare noe enkelt som virker», sier han.","montor_says":"Tidsprogram på gulvvarme og avtrekk ved behov eller fukt — ikke full drift døgnet rundt. Senk når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. Enkel klokke og fuktføler holder her — det trenger ikke mer for dette badet, sier du til eieren.","tag":"Nytt bad · styring","quiz_ref":"VV20","learner_prompt":"Beste tiltak uten regning?","wrong_thought":"«KNX-programmering er påkrevd for bad med gulvvarme og avtrekk.»","exam_trap":{"title":"«Regn kanal 160 mm først»","text":"På prøven: tidsprogram og fuktstyring for bad med gulvvarme og avtrekk — ikke kanaldim, bus eller COP."}}],"takeaway":["Tidsprogram gulv + vifte ved behov","Ikke max drift 24/7","Enkel klokke og fuktføler er nok"]}'::jsonb,
+    '«Nytt bad med gulvvarme og avtrekk — jeg vil ha lavt forbruk og godt inneklima, men ikke noe fancy.»
 Nytt bad · styring
-800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft — og uten at du skal regne kWh for hele året.
+800 W gulvvarme, avtrekksvifte, termostat med gulvføler. Eier vil spare uten dårlig luft — og uten at du skal regne kWh for hele året. «Bare noe enkelt som virker», sier han.
 «KNX-programmering er påkrevd for bad med gulvvarme og avtrekk.»
-Fornuftig styring er poenget her — tidsprogram på gulvvarme og avtrekksvifte ved behov eller fukt, ikke full drift døgnet rundt. Senk når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. KNX, kanaldim og COP er distraktorer på prøven — enkel klokke og fuktføler er nok.
+Tidsprogram på gulvvarme og avtrekk ved behov eller fukt — ikke full drift døgnet rundt. Senk når badet står ubrukt, kjør vifte når noen dusjer eller fukt stiger. Enkel klokke og fuktføler holder her — det trenger ikke mer for dette badet, sier du til eieren.
 Beste tiltak uten regning?
 «Regn kanal 160 mm først»
-Integrert scenario — velg styring, ikke VVS eller bus. Tidsprogram og fuktstyring er riktig nivå for bad med gulvvarme og avtrekk sammen.
+På prøven: tidsprogram og fuktstyring for bad med gulvvarme og avtrekk — ikke kanaldim, bus eller COP.
 Tidsprogram gulv + vifte ved behov
 Ikke max drift 24/7
 Enkel klokke og fuktføler er nok',
-    'c4dd99875b07ee11be42ec13774af6e6937a384e6f88b9bd7e7987922aa1315e',
+    '9abe1e2fb6590c3eb2a200010b02905a3864fffe8579c25ee8511e90a5743b64',
     2,
     18,
     TRUE,

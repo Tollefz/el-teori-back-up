@@ -14,19 +14,18 @@
     {
       "tag": "Bad · jordfeil",
       "quiz_ref": "VV17",
-      "situation": "Jordfeilbryter løser ut når gulvvarmen aktiveres. Forrige montør foreslo svakere RCD «så det slipper å trippe». Eier vil ha varme i kveld.",
+      "situation": "Jordfeilbryter løser ut når gulvvarmen aktiveres. Forrige montør foreslo svakere RCD «så det slipper å trippe». Eier vil ha varme i kveld og peker på termostaten som står på fullt.",
       "learner_prompt": "Hva gjør du?",
-      "wrong_thought": "«Bytt til 300 mA — da slutter den å trippe.»",
-      "montor_says": "Stopp. Dokumenter symptomet og mistenk isolasjonsfeil i kabel eller fukt. Mål isolasjon etter prosedyre — ikke «løs» det med svakere vern alene. Tripper den bare når gulvvarmen går, peker fingeren mot anlegget — ikke tilfeldig nettfeil. Skriv det ned før du bytter noe.",
+      "wrong_thought": "«Bytt til 300 mA — da slutter den å trippe og vi får varme i kveld.»",
+      "montor_says": "Varme i kveld får du ikke før vi vet hvorfor den tripper. Jeg dokumenterer og måler isolasjon — svakere vern løser ikke feilen. Tripper den bare når gulvvarmen går, peker fingeren mot anlegget. Da finner vi årsaken først — ikke bare skrur på varme.",
       "exam_trap": {
         "title": "«Dimensjon avtrekkskanal først»",
-        "text": "VVS-distraktor. Symptom + dokumentasjon + isolasjon — det er riktig rekkefølge her. Ikke bytt vern for å «slutte å trippe» uten å finne årsaken."
+        "text": "På prøven: symptom, dokumentasjon og isolasjon — ikke VVS-kanal eller svakere RCD uten å finne årsaken."
       }
     }
   ],
   "takeaway": [
     "Tripper ved gulvvarme → mistenk isolasjon",
-    "Dokumenter før utbedring — ikke svakere RCD alene",
-    "Skriv ned symptomet før du bytter vern"
+    "Dokumenter før utbedring — ikke svakere RCD alene"
   ]
 }
